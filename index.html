@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Moiz — .NET Full-Stack Developer</title>
+<meta name="description" content="Muhammad Moiz is a .NET Full-Stack Developer in Karachi, Pakistan, building production web applications and backend systems across fraud risk management, POS, delivery and e-commerce with C#, ASP.NET Core, SQL Server and Angular.">
+<meta name="author" content="Muhammad Moiz">
+<meta name="theme-color" content="#FBFAF8">
+<link rel="canonical" href="https://moizdev.vercel.app/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Muhammad Moiz — .NET Full-Stack Developer">
+<meta property="og:description" content="Building reliable software for complex business systems. Production .NET applications across fraud risk management, POS, delivery and e-commerce.">
+<meta property="og:url" content="https://moizdev.vercel.app/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Muhammad Moiz — .NET Full-Stack Developer">
+<meta name="twitter:description" content="Building reliable software for complex business systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Muhammad Moiz",
+  "jobTitle": ".NET Full-Stack Developer",
+  "email": "mailto:muhammadmoiz.net@gmail.com",
+  "telephone": "+92-312-1158240",
+  "url": "https://moizdev.vercel.app/",
+  "sameAs": ["https://www.linkedin.com/in/m-moiz-a4a378258"],
+  "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
+  "knowsAbout": ["C#", "ASP.NET Core", "SQL Server", "Angular", "Entity Framework Core", "REST API design"],
+  "alumniOf": [
+    { "@type": "EducationalOrganization", "name": "Virtual University of Pakistan" },
+    { "@type": "EducationalOrganization", "name": "Aptech Learning, Karachi" }
+  ]
+}
+</script>
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --paper:#FBFAF8;
+  --paper-2:#F5F3EF;
+  --ink:#15161A;
+  --ink-soft:#3A3C42;
+  --muted:#6E7076;
+  --faint:#9B9CA1;
+  --rule:#E4E1DB;
+  --rule-strong:#D3CFC7;
+  --accent:#1F47B8;
+  --accent-wash:#EDF0FA;
+  --ok:#2F7A55;
+  --warn:#A3762A;
+
+  --fs-display:clamp(2.55rem,6.1vw,4.6rem);
+  --fs-h2:clamp(1.85rem,3.4vw,2.65rem);
+  --fs-h3:clamp(1.35rem,2.2vw,1.85rem);
+  --fs-lead:clamp(1.03rem,1.45vw,1.19rem);
+  --fs-body:1rem;
+  --fs-sm:.875rem;
+  --fs-xs:.75rem;
+
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+
+  --gut:clamp(20px,4.5vw,56px);
+  --maxw:1280px;
+  --sec-y:clamp(72px,9vw,132px);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html:focus-within{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:var(--fs-body);line-height:1.6;
+  font-weight:400;letter-spacing:-.006em;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+img,svg{display:block;max-width:100%}
+h1,h2,h3,h4{margin:0;font-weight:500;letter-spacing:-.028em;line-height:1.07}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--accent);color:#fff}
+
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+.skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--ink);color:var(--paper);padding:12px 18px;font-size:var(--fs-sm)}
+.skip:focus{left:12px;top:12px}
+
+/* ============ PRIMITIVES ============ */
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding-inline:var(--gut)}
+
+.mono{font-family:var(--mono);font-size:var(--fs-xs);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);font-weight:400}
+.lead{font-size:var(--fs-lead);line-height:1.62;color:var(--ink-soft);letter-spacing:-.012em;max-width:60ch}
+.dim{color:var(--muted)}
+.measure{max-width:66ch}
+
+.rule{height:1px;background:var(--rule);border:0;margin:0}
+
+/* section scaffold: index number sits in the left margin like a technical publication */
+.section{padding-block:var(--sec-y);border-top:1px solid var(--rule)}
+.section-head{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-bottom:clamp(38px,5vw,64px)}
+.section-head .kicker{display:flex;align-items:baseline;gap:14px}
+.section-head .kicker::after{content:"";flex:1;height:1px;background:var(--rule)}
+.section-head h2{font-size:var(--fs-h2)}
+.section-head .lead{margin-top:4px}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  height:46px;padding:0 22px;border:1px solid var(--ink);
+  font-size:var(--fs-sm);font-weight:500;letter-spacing:-.01em;
+  transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease);
+}
+.btn-solid{background:var(--ink);color:var(--paper)}
+.btn-solid:hover{background:var(--accent);border-color:var(--accent)}
+.btn-line{border-color:var(--rule-strong);color:var(--ink)}
+.btn-line:hover{border-color:var(--ink)}
+.btn:active{transform:translateY(1px)}
+
+.tag{font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;color:var(--muted);white-space:nowrap}
+
+/* ============ NAV ============ */
+.nav{position:sticky;top:0;z-index:90;background:rgba(251,250,248,.86);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .25s var(--ease),background .25s var(--ease)}
+.nav.is-stuck{border-bottom-color:var(--rule)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px;transition:height .28s var(--ease)}
+.nav.is-stuck .nav-in{height:60px}
+.brand{display:flex;align-items:baseline;gap:12px;font-weight:500;letter-spacing:-.02em}
+.brand .dot{width:7px;height:7px;background:var(--accent);flex:none;transform:translateY(-1px)}
+.brand small{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.nav-links{display:flex;align-items:center;gap:clamp(18px,2.4vw,32px)}
+.nav-links a{font-size:var(--fs-sm);color:var(--muted);position:relative;padding-block:6px;transition:color .18s var(--ease)}
+.nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--ink);transition:right .28s var(--ease)}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover::after{right:0}
+.nav-links a.is-active{color:var(--ink)}
+.nav-links a.is-active::after{right:0;background:var(--accent)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 15px;border:1px solid var(--rule-strong);font-size:var(--fs-sm);transition:border-color .2s var(--ease),background .2s var(--ease)}
+.nav-cta:hover{border-color:var(--ink);background:var(--paper-2)}
+.nav-right{display:flex;align-items:center;gap:24px}
+.burger{display:none;width:42px;height:42px;margin-right:-10px;align-items:center;justify-content:center}
+.burger span{display:block;width:20px;height:1px;background:var(--ink);position:relative;transition:background .2s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:1px;background:var(--ink);transition:transform .28s var(--ease)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.nav.menu-open .burger span{background:transparent}
+.nav.menu-open .burger span::before{transform:translateY(6px) rotate(45deg)}
+.nav.menu-open .burger span::after{transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{display:none;border-top:1px solid var(--rule);background:var(--paper)}
+.mobile-menu a{display:flex;align-items:baseline;gap:14px;padding:16px 0;border-bottom:1px solid var(--rule);font-size:1.05rem}
+.mobile-menu a .mono{font-size:.68rem}
+.mobile-menu .btn{width:100%;margin-top:24px}
+
+/* ============ HERO ============ */
+.hero{padding-top:clamp(46px,7vw,88px);padding-bottom:clamp(48px,6vw,80px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(32px,5vw,72px);align-items:end}
+.hero h1{font-size:var(--fs-display);letter-spacing:-.04em;max-width:14ch;margin-top:22px}
+.hero .lead{margin-top:26px;max-width:52ch}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px}
+.hero-eyebrow .bar{width:26px;height:1px;background:var(--accent)}
+.hero-stack{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:30px;padding-top:18px;border-top:1px solid var(--rule);max-width:52ch}
+.hero-stack .tag+.tag::before{content:"·";margin-right:10px;color:var(--rule-strong)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+
+/* hero system diagram */
+.diagram{border:1px solid var(--rule);background:
+   linear-gradient(90deg,var(--rule) 1px,transparent 1px) 0 0/ calc(100%/6) 100%,
+   var(--paper);
+  padding:clamp(18px,2.4vw,26px)}
+.diagram-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--rule);margin-bottom:20px}
+.node{border:1px solid var(--rule-strong);background:var(--paper);padding:11px 13px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.node b{font-weight:500;font-size:.9rem;letter-spacing:-.015em}
+.node .tag{font-size:.66rem}
+.node.is-key{border-color:var(--accent);box-shadow:inset 2px 0 0 var(--accent)}
+.connector{height:26px;margin-left:16px;border-left:1px dashed var(--rule-strong);position:relative}
+.connector::after{content:"";position:absolute;left:-3px;bottom:0;width:5px;height:5px;border-right:1px solid var(--rule-strong);border-bottom:1px solid var(--rule-strong);transform:rotate(45deg)}
+.diagram-foot{margin-top:20px;padding-top:14px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* ============ CREDIBILITY ============ */
+.strip{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule)}
+.strip-in{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip-item{padding:26px 0 26px 26px;border-left:1px solid var(--rule)}
+.strip-item:first-child{padding-left:0;border-left:0}
+.strip-item b{display:block;font-family:var(--mono);font-size:clamp(1.35rem,2.4vw,1.9rem);font-weight:500;letter-spacing:-.03em;color:var(--ink);line-height:1}
+.strip-item span{display:block;margin-top:9px;font-size:var(--fs-sm);color:var(--muted);max-width:22ch;line-height:1.45}
+
+/* ============ WORK ============ */
+.project{padding-block:clamp(56px,7vw,96px);border-top:1px solid var(--rule)}
+.project:first-of-type{border-top:0;padding-top:0}
+.project-grid{display:grid;grid-template-columns:minmax(0,164px) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.project-meta{display:flex;flex-direction:column;gap:20px;border-top:1px solid var(--ink);padding-top:16px}
+.project-idx{font-family:var(--mono);font-size:1.55rem;font-weight:500;letter-spacing:-.02em;line-height:1;color:var(--ink)}
+.meta-row .mono{display:block;margin-bottom:6px}
+.meta-row p{font-size:var(--fs-sm);color:var(--ink-soft);line-height:1.5}
+.project-body h3{font-size:var(--fs-h3);max-width:20ch}
+.project-body>p{margin-top:16px}
+.highlight{margin-top:26px;padding:16px 0 16px 20px;border-left:2px solid var(--accent);font-size:1.02rem;color:var(--ink);letter-spacing:-.015em;max-width:58ch}
+.stack-line{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:22px}
+.stack-line .tag+.tag::before{content:"·";margin-right:8px;color:var(--rule-strong)}
+.case-open{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-size:var(--fs-sm);font-weight:500;border-bottom:1px solid var(--rule-strong);padding-bottom:5px;transition:border-color .22s var(--ease),color .22s var(--ease)}
+.case-open .arrow{transition:transform .28s var(--ease)}
+.case-open:hover{color:var(--accent);border-color:var(--accent)}
+.case-open:hover .arrow{transform:translateX(4px)}
+.preview{margin-top:clamp(30px,4vw,46px)}
+.preview-cap{display:flex;justify-content:space-between;gap:14px;margin-top:10px;flex-wrap:wrap}
+
+/* ---- abstract UI preview panels ---- */
+.panel{border:1px solid var(--rule);background:var(--paper);overflow:hidden}
+.panel-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 16px;border-bottom:1px solid var(--rule);background:var(--paper-2)}
+.panel-bar .dots{display:flex;gap:5px}
+.panel-bar .dots i{width:6px;height:6px;border:1px solid var(--rule-strong);border-radius:50%}
+.panel-pad{padding:clamp(14px,2vw,22px)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--rule)}
+.kpi{padding:14px 16px;border-left:1px solid var(--rule)}
+.kpi:first-child{border-left:0}
+.kpi b{display:block;font-family:var(--mono);font-size:1.02rem;font-weight:500;letter-spacing:-.02em}
+.kpi span{font-family:var(--mono);font-size:.63rem;letter-spacing:.07em;text-transform:uppercase;color:var(--faint)}
+.kpi.up b{color:var(--accent)}
+.table{width:100%;border-collapse:collapse;font-size:.78rem}
+.table th{font-family:var(--mono);font-size:.63rem;letter-spacing:.07em;text-transform:uppercase;color:var(--faint);font-weight:400;text-align:left;padding:9px 16px;border-bottom:1px solid var(--rule)}
+.table td{padding:10px 16px;border-bottom:1px solid var(--rule);color:var(--ink-soft);font-family:var(--mono);font-size:.72rem}
+.table tr:last-child td{border-bottom:0}
+.table td:first-child{color:var(--ink)}
+.status{display:inline-flex;align-items:center;gap:7px}
+.status i{width:5px;height:5px;border-radius:50%;background:var(--ok);flex:none}
+.status.w i{background:var(--warn)}
+.status.n i{background:var(--rule-strong)}
+.bar-track{height:5px;background:var(--paper-2);border:1px solid var(--rule);position:relative}
+.bar-fill{position:absolute;inset:0 auto 0 0;background:var(--ink)}
+.bar-fill.acc{background:var(--accent)}
+.spark{width:100%;height:auto}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.split>*+*{border-left:1px solid var(--rule)}
+.chan{padding:16px}
+.chan-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.ticket{border:1px solid var(--rule);padding:9px 11px;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.ticket:last-child{margin-bottom:0}
+.ticket b{font-family:var(--mono);font-size:.72rem;font-weight:500}
+.queue-row{display:grid;grid-template-columns:minmax(0,1fr) 96px 74px;gap:14px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--rule)}
+.queue-row:last-child{border-bottom:0}
+.queue-row .name{font-family:var(--mono);font-size:.72rem;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ============ METRICS ============ */
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--ink)}
+.metric{padding:clamp(26px,3.4vw,42px) clamp(20px,2.6vw,34px);border-left:1px solid var(--rule)}
+.metric:first-child{border-left:0;padding-left:0}
+.metric b{display:block;font-family:var(--mono);font-size:clamp(2.6rem,6.4vw,4.4rem);font-weight:400;letter-spacing:-.05em;line-height:.95;color:var(--ink)}
+.metric h3{margin-top:18px;font-size:1.05rem;font-weight:500}
+.metric p{margin-top:10px;font-size:var(--fs-sm);color:var(--muted);max-width:34ch;line-height:1.55}
+
+/* ============ EXPERIENCE ============ */
+.tl{border-top:1px solid var(--rule)}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding-block:clamp(30px,3.6vw,46px);border-bottom:1px solid var(--rule);position:relative}
+.job-when .mono{display:block}
+.job-when .co{margin-top:10px;font-size:1.02rem;font-weight:500;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.job-when .co i{width:6px;height:6px;background:var(--rule-strong);flex:none}
+.job.now .co i{background:var(--accent)}
+.job h3{font-size:1.28rem}
+.job .role-note{margin-top:12px;font-size:var(--fs-sm);color:var(--muted);max-width:56ch}
+.job details{margin-top:18px}
+.job summary{display:none}
+.job-points{display:grid;gap:11px;margin-top:4px}
+.job-points li{display:grid;grid-template-columns:18px 1fr;gap:8px;font-size:var(--fs-sm);color:var(--ink-soft);line-height:1.55;max-width:66ch}
+.job-points li::before{content:"—";color:var(--rule-strong)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.chip{border:1px solid var(--rule);padding:4px 9px;font-family:var(--mono);font-size:.66rem;letter-spacing:.03em;color:var(--muted)}
+
+/* ============ STACK ============ */
+.stack-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.stack-col{padding:26px 24px 30px;border-left:1px solid var(--rule)}
+.stack-col:first-child{border-left:0;padding-left:0}
+.stack-col h3{font-size:1rem;font-weight:500;margin-bottom:18px}
+.stack-col li{font-family:var(--mono);font-size:.78rem;color:var(--ink-soft);padding:7px 0;border-bottom:1px solid var(--rule);letter-spacing:-.005em}
+.stack-col li:last-child{border-bottom:0}
+
+/* ============ ABOUT ============ */
+.about-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px)}
+.about h2{font-size:var(--fs-h2);max-width:17ch}
+.about .lead{margin-top:24px}
+.facts{border-top:1px solid var(--ink)}
+.fact{padding:18px 0;border-bottom:1px solid var(--rule)}
+.fact .mono{display:block;margin-bottom:7px}
+.fact p{font-size:.95rem;color:var(--ink-soft);line-height:1.5}
+.fact p span{display:block;color:var(--muted);font-size:var(--fs-sm)}
+
+/* ============ ACHIEVEMENTS ============ */
+.awards{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--rule)}
+.award{padding:26px 26px 26px 0;border-left:1px solid var(--rule);padding-left:26px;display:flex;gap:18px;align-items:baseline}
+.award:first-child{border-left:0;padding-left:0}
+.award h3{font-size:1.05rem;font-weight:500}
+.award p{margin-top:6px;font-size:var(--fs-sm);color:var(--muted)}
+
+/* ============ CONTACT ============ */
+.contact{border-top:1px solid var(--ink)}
+.contact h2{font-size:clamp(2.1rem,4.6vw,3.35rem);letter-spacing:-.04em;max-width:16ch}
+.contact .lead{margin-top:22px}
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.contact-list{margin-top:44px;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(3,1fr)}
+.contact-list div{padding:18px 20px 0 20px;border-left:1px solid var(--rule)}
+.contact-list div:first-child{padding-left:0;border-left:0}
+.contact-list .mono{display:block;margin-bottom:6px}
+.contact-list a,.contact-list p{font-size:.92rem;color:var(--ink-soft);word-break:break-word}
+.contact-list a:hover{color:var(--accent)}
+
+/* ============ FOOTER ============ */
+footer{border-top:1px solid var(--rule);padding-block:34px 40px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
+.foot b{font-weight:500;letter-spacing:-.02em}
+.foot p{font-size:var(--fs-sm);color:var(--muted);margin-top:4px}
+.foot-links{display:flex;gap:22px;font-size:var(--fs-sm)}
+.foot-links a{color:var(--muted)}
+.foot-links a:hover{color:var(--ink)}
+
+/* ============ CASE STUDY OVERLAY ============ */
+.case{position:fixed;inset:0;z-index:120;display:block}
+.case[hidden]{display:none}
+.case-scrim{position:absolute;inset:0;background:rgba(21,22,26,.32);opacity:0;transition:opacity .3s var(--ease)}
+.case.is-open .case-scrim{opacity:1}
+.case-sheet{
+  position:absolute;top:0;right:0;bottom:0;width:min(980px,100%);
+  background:var(--paper);border-left:1px solid var(--rule);
+  overflow-y:auto;overscroll-behavior:contain;
+  transform:translateX(24px);opacity:0;transition:transform .36s var(--ease),opacity .3s var(--ease);
+}
+.case.is-open .case-sheet{transform:none;opacity:1}
+.case-top{position:sticky;top:0;background:rgba(251,250,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px clamp(20px,3.4vw,44px);z-index:2}
+.case-close{display:inline-flex;align-items:center;gap:9px;font-size:var(--fs-sm);border:1px solid var(--rule-strong);height:36px;padding:0 14px;transition:border-color .2s,background .2s}
+.case-close:hover{border-color:var(--ink);background:var(--paper-2)}
+.case-body{padding:clamp(30px,4.4vw,58px) clamp(20px,3.4vw,44px) clamp(48px,6vw,80px)}
+.case-body h3{font-size:clamp(1.7rem,3.4vw,2.4rem);letter-spacing:-.035em;max-width:20ch}
+.case-body .lead{margin-top:20px}
+.case-sec{margin-top:clamp(32px,4vw,52px);padding-top:26px;border-top:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,160px) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
+.case-sec>.mono{padding-top:3px}
+.case-sec p+p{margin-top:12px}
+.case-sec p{color:var(--ink-soft);max-width:68ch;line-height:1.65}
+.case-list{display:grid;gap:10px}
+.case-list li{display:grid;grid-template-columns:16px 1fr;gap:10px;color:var(--ink-soft);font-size:.95rem;line-height:1.55;max-width:68ch}
+.case-list li::before{content:"";width:5px;height:5px;background:var(--accent);margin-top:9px}
+.arch{border:1px solid var(--rule);padding:clamp(16px,2.4vw,24px);background:var(--paper-2)}
+.arch-row{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+.arch-box{flex:1 1 150px;border:1px solid var(--rule-strong);background:var(--paper);padding:12px 14px}
+.arch-box b{display:block;font-size:.88rem;font-weight:500;letter-spacing:-.015em}
+.arch-box span{font-family:var(--mono);font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);display:block;margin-top:5px}
+.arch-flow{display:flex;align-items:center;justify-content:center;padding:9px 0;color:var(--rule-strong);font-family:var(--mono);font-size:.75rem}
+.note{margin-top:22px;padding:14px 16px;border:1px dashed var(--rule-strong);font-size:var(--fs-sm);color:var(--muted);max-width:68ch}
+.impact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.impact-grid div{background:var(--paper);padding:18px 20px}
+.impact-grid b{display:block;font-family:var(--mono);font-size:1.55rem;font-weight:500;letter-spacing:-.03em;color:var(--ink)}
+.impact-grid span{font-size:var(--fs-sm);color:var(--muted);display:block;margin-top:6px;line-height:1.45}
+body.locked{overflow:hidden}
+
+/* ============ REVEAL ============ */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .62s var(--ease),transform .62s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr;align-items:start}
+  .about-grid{grid-template-columns:1fr}
+  .stack-grid{grid-template-columns:repeat(2,1fr)}
+  .stack-col:nth-child(3){padding-left:0;border-left:0}
+  .stack-col:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+  .contact-list{grid-template-columns:1fr 1fr}
+  .contact-list div:nth-child(3){padding-left:0;border-left:0;padding-top:18px;border-top:1px solid var(--rule);margin-top:18px;grid-column:1/-1}
+}
+@media (max-width:860px){
+  .nav-links,.nav-right .nav-cta{display:none}
+  .burger{display:inline-flex}
+  .nav.menu-open .mobile-menu{display:block}
+  .strip-in{grid-template-columns:1fr 1fr}
+  .strip-item{padding:20px 0 20px 20px}
+  .strip-item:nth-child(3),.strip-item:nth-child(4){border-top:1px solid var(--rule)}
+  .strip-item:nth-child(3){padding-left:0;border-left:0}
+  .metrics{grid-template-columns:1fr}
+  .metric{border-left:0;padding-left:0;border-top:1px solid var(--rule)}
+  .metric:first-child{border-top:0;padding-top:6px}
+  .metric b{font-size:clamp(3rem,17vw,4.2rem)}
+  .project-grid{grid-template-columns:1fr;gap:22px}
+  .project-meta{flex-direction:row;flex-wrap:wrap;gap:14px 28px;align-items:baseline}
+  .job{grid-template-columns:1fr;gap:14px}
+  .job summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;padding:11px 0;border-top:1px solid var(--rule);font-size:var(--fs-sm);color:var(--muted);list-style:none}
+  .job summary::-webkit-details-marker{display:none}
+  .job summary .sign{font-family:var(--mono);font-size:1rem;transition:transform .25s var(--ease)}
+  .job details[open] summary .sign{transform:rotate(45deg)}
+  .job details>div{padding-top:12px}
+  .awards{grid-template-columns:1fr}
+  .award{border-left:0;padding-left:0;border-top:1px solid var(--rule)}
+  .award:first-child{border-top:0}
+  .kpis{grid-template-columns:1fr 1fr}
+  .kpi:nth-child(3){border-left:0}
+  .kpi:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+  .case-sec{grid-template-columns:1fr;gap:14px}
+  .case-sheet{width:100%;border-left:0}
+  .queue-row{grid-template-columns:minmax(0,1fr) 64px;gap:10px}
+  .queue-row .hide-sm{display:none}
+}
+@media (max-width:620px){
+  .split{grid-template-columns:1fr}
+  .split>*+*{border-left:0;border-top:1px solid var(--rule)}
+  .table .hide-xs{display:none}
+  .impact-grid{grid-template-columns:1fr}
+  .contact-list{grid-template-columns:1fr}
+  .contact-list div{padding-left:0;border-left:0;border-top:1px solid var(--rule);padding-top:16px;margin-top:0}
+  .contact-list div:first-child{border-top:0;padding-top:18px}
+  .contact-list div:nth-child(3){margin-top:0}
+  .hero-actions .btn,.contact-actions .btn{flex:1 1 100%}
+}
+@media (max-width:480px){
+  .stack-grid{grid-template-columns:1fr}
+  .stack-col{padding-left:0;border-left:0;border-top:1px solid var(--rule);padding-top:22px}
+  .stack-col:first-child{border-top:0}
+  .stack-col:nth-child(-n+2){border-bottom:0}
+  .strip-in{grid-template-columns:1fr}
+  .strip-item{padding:16px 0;border-left:0;border-top:1px solid var(--rule)}
+  .strip-item:first-child{border-top:0}
+  .strip-item:nth-child(3){border-top:1px solid var(--rule)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html:focus-within{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  .rv{opacity:1;transform:none}
+}
+
+@media print{
+  .nav,.case,.preview,.hero-actions,.contact-actions{display:none !important}
+  body{background:#fff}
+  .section{padding-block:24px;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============== NAV ============== -->
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="Muhammad Moiz, home">
+      <span class="dot" aria-hidden="true"></span>
+      Muhammad Moiz
+      <small>Karachi</small>
+    </a>
+    <nav class="nav-right" aria-label="Primary">
+      <div class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#stack">Stack</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="Muhammad_Moiz_CV.pdf" download>Résumé</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span></button>
+    </nav>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="wrap" style="padding-block:8px 28px">
+      <a href="#work"><span class="mono">01</span> Work</a>
+      <a href="#impact"><span class="mono">02</span> Impact</a>
+      <a href="#experience"><span class="mono">03</span> Experience</a>
+      <a href="#stack"><span class="mono">04</span> Stack</a>
+      <a href="#about"><span class="mono">05</span> About</a>
+      <a href="#contact"><span class="mono">06</span> Contact</a>
+      <a class="btn btn-solid" href="Muhammad_Moiz_CV.pdf" download>Download résumé</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ============== HERO ============== -->
+<section class="wrap hero">
+  <div class="hero-grid">
+    <div>
+      <p class="hero-eyebrow mono"><span class="bar" aria-hidden="true"></span>.NET Full-Stack Developer</p>
+      <h1>Building reliable software for complex business systems.</h1>
+      <p class="lead">I build production-grade web applications and backend systems with .NET, SQL Server and modern frontend technologies.</p>
+      <div class="hero-stack" aria-label="Primary technologies">
+        <span class="tag">C#</span><span class="tag">ASP.NET Core</span><span class="tag">SQL Server</span><span class="tag">Angular</span><span class="tag">REST APIs</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#work">View selected work</a>
+        <a class="btn btn-line" href="Muhammad_Moiz_CV.pdf" download>Download résumé</a>
+      </div>
+    </div>
+
+    <div class="diagram rv" aria-hidden="true">
+      <div class="diagram-head">
+        <span class="mono">Request path</span>
+        <span class="mono">Typical stack</span>
+      </div>
+      <div class="node"><b>Angular / jQuery client</b><span class="tag">UI</span></div>
+      <div class="connector"></div>
+      <div class="node is-key"><b>REST API — ASP.NET Core</b><span class="tag">Auth · JWT</span></div>
+      <div class="connector"></div>
+      <div class="node"><b>Service &amp; validation layer</b><span class="tag">C#</span></div>
+      <div class="connector"></div>
+      <div class="node"><b>SQL Server</b><span class="tag">Procs · Indexes</span></div>
+      <div class="diagram-foot">
+        <span class="mono">Batch · Caching · Pagination</span>
+        <span class="mono">Millions of rows / day</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CREDIBILITY ============== -->
+<section class="strip" aria-label="At a glance">
+  <div class="wrap strip-in">
+    <div class="strip-item"><b>1+</b><span>Year of professional experience</span></div>
+    <div class="strip-item"><b>10+</b><span>Production modules shipped</span></div>
+    <div class="strip-item"><b>40%</b><span>Improvement in application response times</span></div>
+    <div class="strip-item"><b>~30%</b><span>Faster order processing</span></div>
+  </div>
+</section>
+
+<!-- ============== SELECTED WORK ============== -->
+<section class="section wrap" id="work" style="border-top:0">
+  <div class="section-head rv">
+    <div class="kicker"><span class="mono">Selected work</span></div>
+    <h2>Four systems, built to stay up.</h2>
+    <p class="lead">Enterprise and retail platforms delivered in production environments. Client data and internal implementation details are withheld; previews below are conceptual representations of the interfaces involved.</p>
+  </div>
+
+  <!-- PROJECT 01 -->
+  <article class="project" id="p1">
+    <div class="project-grid">
+      <div class="project-meta rv">
+        <span class="project-idx">01</span>
+        <div class="meta-row"><span class="mono">Category</span><p>Enterprise software</p></div>
+        <div class="meta-row"><span class="mono">Context</span><p>Ciphertronix · 2026</p></div>
+      </div>
+      <div class="project-body rv">
+        <h3>Fraud Risk Management Platform</h3>
+        <p class="lead">Developing fraud risk management solutions for high-volume transaction systems, including data drift reporting, data-source monitoring, fraud rule workflows, validation and transaction investigation.</p>
+        <div class="stack-line">
+          <span class="tag">ASP.NET Core</span><span class="tag">C#</span><span class="tag">SQL Server</span><span class="tag">Angular</span>
+        </div>
+        <p class="highlight">Built validation and processing workflows designed for millions of daily transactions.</p>
+        <button class="case-open" data-case="case1" aria-haspopup="dialog">View case study <span class="arrow" aria-hidden="true">→</span></button>
+      </div>
+    </div>
+
+    <div class="preview rv">
+      <div class="panel">
+        <div class="panel-bar">
+          <span class="mono">Data source monitoring</span>
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+        <div class="kpis">
+          <div class="kpi"><span>Sources</span><b>18</b></div>
+          <div class="kpi"><span>Freshness</span><b>OK</b></div>
+          <div class="kpi"><span>Drift checks</span><b>126</b></div>
+          <div class="kpi up"><span>Flagged</span><b>03</b></div>
+        </div>
+        <div class="panel-pad" style="border-bottom:1px solid var(--rule)">
+          <svg class="spark" viewBox="0 0 640 92" role="img" aria-label="Conceptual volume trend">
+            <line x1="0" y1="91" x2="640" y2="91" stroke="#E4E1DB"/>
+            <line x1="0" y1="46" x2="640" y2="46" stroke="#E4E1DB" stroke-dasharray="3 4"/>
+            <polyline fill="none" stroke="#15161A" stroke-width="1.4" points="0,70 45,62 90,66 135,50 180,56 225,38 270,44 315,30 360,40 405,26 450,34 495,22 540,31 585,18 630,24"/>
+            <polyline fill="none" stroke="#1F47B8" stroke-width="1.4" stroke-dasharray="4 4" points="0,82 45,79 90,80 135,74 180,76 225,70 270,72 315,66 360,69 405,62 450,66 495,58 540,63 585,55 630,58"/>
+          </svg>
+        </div>
+        <table class="table">
+          <caption class="mono" style="text-align:left;padding:10px 16px;color:var(--faint)">Conceptual representation — no client data</caption>
+          <thead><tr><th>Source</th><th class="hide-xs">Check</th><th>Volume</th><th>State</th></tr></thead>
+          <tbody>
+            <tr><td>SRC-014</td><td class="hide-xs">Sequence gap</td><td>1,284,902</td><td><span class="status"><i></i>Healthy</span></td></tr>
+            <tr><td>SRC-027</td><td class="hide-xs">Duplicate ratio</td><td>862,410</td><td><span class="status w"><i></i>Review</span></td></tr>
+            <tr><td>SRC-031</td><td class="hide-xs">Freshness</td><td>2,041,336</td><td><span class="status"><i></i>Healthy</span></td></tr>
+            <tr><td>SRC-046</td><td class="hide-xs">Anomaly score</td><td>417,088</td><td><span class="status n"><i></i>Queued</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="preview-cap">
+        <span class="mono">Fig. 01 — Monitoring &amp; drift reporting</span>
+        <span class="mono">Conceptual</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- PROJECT 02 -->
+  <article class="project" id="p2">
+    <div class="project-grid">
+      <div class="project-meta rv">
+        <span class="project-idx">02</span>
+        <div class="meta-row"><span class="mono">Category</span><p>Retail systems</p></div>
+        <div class="meta-row"><span class="mono">Context</span><p>Out2Sol · 2025–2026</p></div>
+      </div>
+      <div class="project-body rv">
+        <h3>Point of Sale &amp; Delivery Management</h3>
+        <p class="lead">Production POS and delivery-management platform supporting Dine-In, Drive-Through and Kiosk ordering workflows.</p>
+        <div class="stack-line">
+          <span class="tag">C#</span><span class="tag">ASP.NET Core</span><span class="tag">REST APIs</span><span class="tag">SQL Server</span><span class="tag">jQuery</span><span class="tag">Bootstrap</span>
+        </div>
+        <p class="highlight">Reduced order-processing time by approximately 30%.</p>
+        <button class="case-open" data-case="case2" aria-haspopup="dialog">View case study <span class="arrow" aria-hidden="true">→</span></button>
+      </div>
+    </div>
+
+    <div class="preview rv">
+      <div class="panel">
+        <div class="panel-bar">
+          <span class="mono">Order channels</span>
+          <span class="mono">Live queue</span>
+        </div>
+        <div class="split">
+          <div class="chan">
+            <div class="chan-head"><span class="mono">Dine-in</span><span class="tag">07 open</span></div>
+            <div class="ticket"><b>#4412 · T12</b><span class="status"><i></i>Served</span></div>
+            <div class="ticket"><b>#4413 · T04</b><span class="status w"><i></i>Kitchen</span></div>
+            <div class="ticket"><b>#4414 · T09</b><span class="status n"><i></i>Queued</span></div>
+          </div>
+          <div class="chan">
+            <div class="chan-head"><span class="mono">Drive-through / kiosk</span><span class="tag">04 open</span></div>
+            <div class="ticket"><b>#4415 · LANE 2</b><span class="status"><i></i>Paid</span></div>
+            <div class="ticket"><b>#4416 · KIOSK 1</b><span class="status w"><i></i>Packing</span></div>
+            <div class="ticket"><b>#4417 · LANE 1</b><span class="status n"><i></i>Queued</span></div>
+          </div>
+        </div>
+        <div class="panel-pad" style="border-top:1px solid var(--rule)">
+          <div style="display:flex;justify-content:space-between;margin-bottom:10px"><span class="mono">Order cycle — before / after optimisation</span><span class="tag">~30% faster</span></div>
+          <div style="display:grid;gap:8px">
+            <div style="display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center"><span class="tag">Before</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span></div>
+            <div style="display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center"><span class="tag">After</span><span class="bar-track"><span class="bar-fill acc" style="width:70%"></span></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="preview-cap">
+        <span class="mono">Fig. 02 — Channel queue &amp; dispatch</span>
+        <span class="mono">Conceptual</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- PROJECT 03 -->
+  <article class="project" id="p3">
+    <div class="project-grid">
+      <div class="project-meta rv">
+        <span class="project-idx">03</span>
+        <div class="meta-row"><span class="mono">Category</span><p>E-commerce</p></div>
+        <div class="meta-row"><span class="mono">Context</span><p>Out2Sol · 2025–2026</p></div>
+      </div>
+      <div class="project-body rv">
+        <h3>E-Commerce Product Management</h3>
+        <p class="lead">Product, category and inventory management platform with real-time updates and enterprise reporting.</p>
+        <div class="stack-line">
+          <span class="tag">ASP.NET Core MVC</span><span class="tag">SQL Server</span><span class="tag">Stored Procedures</span><span class="tag">jQuery</span><span class="tag">Bootstrap</span>
+        </div>
+        <p class="highlight">Stored-procedure-optimised data access for business-critical retail operations.</p>
+        <button class="case-open" data-case="case3" aria-haspopup="dialog">View case study <span class="arrow" aria-hidden="true">→</span></button>
+      </div>
+    </div>
+
+    <div class="preview rv">
+      <div class="panel">
+        <div class="panel-bar"><span class="mono">Catalogue &amp; inventory</span><span class="mono">Real-time</span></div>
+        <table class="table">
+          <caption class="mono" style="text-align:left;padding:10px 16px;color:var(--faint)">Conceptual representation — no client data</caption>
+          <thead><tr><th>SKU</th><th class="hide-xs">Category</th><th>Stock level</th><th>Sync</th></tr></thead>
+          <tbody>
+            <tr><td>SKU-1042</td><td class="hide-xs">Beverages</td><td><span class="bar-track" style="display:block;width:120px"><span class="bar-fill" style="width:78%"></span></span></td><td><span class="status"><i></i>Live</span></td></tr>
+            <tr><td>SKU-2288</td><td class="hide-xs">Bakery</td><td><span class="bar-track" style="display:block;width:120px"><span class="bar-fill acc" style="width:34%"></span></span></td><td><span class="status"><i></i>Live</span></td></tr>
+            <tr><td>SKU-3391</td><td class="hide-xs">Packaged</td><td><span class="bar-track" style="display:block;width:120px"><span class="bar-fill" style="width:61%"></span></span></td><td><span class="status w"><i></i>Pending</span></td></tr>
+            <tr><td>SKU-4517</td><td class="hide-xs">Frozen</td><td><span class="bar-track" style="display:block;width:120px"><span class="bar-fill" style="width:12%"></span></span></td><td><span class="status"><i></i>Live</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="preview-cap">
+        <span class="mono">Fig. 03 — Inventory state</span>
+        <span class="mono">Conceptual</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- PROJECT 04 -->
+  <article class="project" id="p4">
+    <div class="project-grid">
+      <div class="project-meta rv">
+        <span class="project-idx">04</span>
+        <div class="meta-row"><span class="mono">Category</span><p>Media platform</p></div>
+        <div class="meta-row"><span class="mono">Context</span><p>Personal project</p></div>
+      </div>
+      <div class="project-body rv">
+        <h3>Video Uploading Platform</h3>
+        <p class="lead">Full-featured video platform with authentication, video upload, categorisation, likes, comments and content moderation.</p>
+        <div class="stack-line">
+          <span class="tag">ASP.NET Core MVC</span><span class="tag">Entity Framework Core</span><span class="tag">REST APIs</span><span class="tag">Repository Pattern</span><span class="tag">SQL Server</span>
+        </div>
+        <p class="highlight">Clean Repository Pattern architecture with query design tuned for high-volume media content.</p>
+        <button class="case-open" data-case="case4" aria-haspopup="dialog">View case study <span class="arrow" aria-hidden="true">→</span></button>
+      </div>
+    </div>
+
+    <div class="preview rv">
+      <div class="panel">
+        <div class="panel-bar"><span class="mono">Upload &amp; moderation queue</span><span class="mono">Conceptual</span></div>
+        <div class="queue-row"><span class="name">upload_0412.mp4</span><span class="bar-track hide-sm"><span class="bar-fill" style="width:100%"></span></span><span class="status"><i></i>Published</span></div>
+        <div class="queue-row"><span class="name">upload_0413.mp4</span><span class="bar-track hide-sm"><span class="bar-fill acc" style="width:64%"></span></span><span class="status w"><i></i>Review</span></div>
+        <div class="queue-row"><span class="name">upload_0414.mp4</span><span class="bar-track hide-sm"><span class="bar-fill" style="width:28%"></span></span><span class="status n"><i></i>Encoding</span></div>
+        <div class="queue-row"><span class="name">upload_0415.mp4</span><span class="bar-track hide-sm"><span class="bar-fill" style="width:8%"></span></span><span class="status n"><i></i>Queued</span></div>
+      </div>
+      <div class="preview-cap">
+        <span class="mono">Fig. 04 — Ingest pipeline states</span>
+        <span class="mono">Conceptual</span>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ============== IMPACT ============== -->
+<section class="section wrap" id="impact">
+  <div class="section-head rv">
+    <div class="kicker"><span class="mono">Measured outcomes</span></div>
+    <h2>Engineering, measured.</h2>
+  </div>
+  <div class="metrics">
+    <div class="metric rv">
+      <b class="count" data-to="40" data-suffix="%">0%</b>
+      <h3>Faster application response times</h3>
+      <p>Achieved by optimising SQL queries, stored procedures and backend logic across production systems.</p>
+    </div>
+    <div class="metric rv">
+      <b class="count" data-to="30" data-prefix="~" data-suffix="%">0%</b>
+      <h3>Reduced order-processing time</h3>
+      <p>Delivered through the Delivery Management System, which streamlined last-mile logistics and order tracking.</p>
+    </div>
+    <div class="metric rv">
+      <b class="count" data-to="10" data-suffix="+">0+</b>
+      <h3>Production POS modules</h3>
+      <p>Core modules developed and maintained for a large-scale Point of Sale platform serving restaurant and retail clients.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============== EXPERIENCE ============== -->
+<section class="section wrap" id="experience">
+  <div class="section-head rv">
+    <div class="kicker"><span class="mono">Experience</span></div>
+    <h2>Where the work happened.</h2>
+  </div>
+
+  <div class="tl">
+    <article class="job now rv">
+      <div class="job-when">
+        <span class="mono">May 2026 — Present</span>
+        <span class="co"><i aria-hidden="true"></i>Ciphertronix</span>
+        <span class="tag" style="display:block;margin-top:6px;margin-left:16px">Karachi · Full-time</span>
+      </div>
+      <div>
+        <h3>Software Developer</h3>
+        <p class="role-note">Developing and maintaining ASP.NET Core, C#, SQL Server and Angular solutions for a high-volume Fraud Risk Management System.</p>
+        <details open>
+          <summary>Responsibilities <span class="sign" aria-hidden="true">+</span></summary>
+          <div>
+            <ul class="job-points">
+              <li>Designed and developed the Data Drift Reporting module with configurable validation, drift detection, filtering, pagination, reporting and optimised data retrieval.</li>
+              <li>Designed and developed Data Source Monitoring covering health, freshness, volume, duplicate, sequence-gap and anomaly monitoring.</li>
+              <li>Enhanced the Fraud Rule Engine with structured rule workflows and redesigned its UI/UX so complex rule configuration is easier to reason about.</li>
+              <li>Built high-performance validation and processing workflows for millions of daily transactions using optimised SQL, indexing, caching, pagination and batch processing.</li>
+              <li>Developed secure REST APIs and Angular interfaces for fraud rules, data quality, source monitoring, validation and transaction investigation.</li>
+            </ul>
+            <div class="chips">
+              <span class="chip">ASP.NET Core</span><span class="chip">C#</span><span class="chip">SQL Server</span><span class="chip">Angular</span><span class="chip">Fraud Rule Engine</span><span class="chip">Data Drift Reporting</span><span class="chip">Data Source Monitoring</span><span class="chip">REST APIs</span><span class="chip">Performance optimisation</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </article>
+
+    <article class="job rv">
+      <div class="job-when">
+        <span class="mono">Apr 2025 — Apr 2026</span>
+        <span class="co"><i aria-hidden="true"></i>Out2Sol</span>
+        <span class="tag" style="display:block;margin-top:6px;margin-left:16px">Karachi · Intern → Full-time</span>
+      </div>
+      <div>
+        <h3>.NET Full-Stack Developer</h3>
+        <p class="role-note">Progressed from intern to full-time developer within two months, recognised for consistent delivery and rapid technical growth.</p>
+        <details open>
+          <summary>Responsibilities <span class="sign" aria-hidden="true">+</span></summary>
+          <div>
+            <ul class="job-points">
+              <li>Developed and maintained 10+ core modules for a large-scale POS system supporting Dine-In, Drive-Through and Kiosk ordering workflows for restaurant and retail clients.</li>
+              <li>Engineered a Delivery Management System that streamlined last-mile logistics and order tracking, reducing order-processing time by approximately 30%.</li>
+              <li>Built an E-Commerce Product Management System with a dynamic product catalogue, category management and real-time inventory updates serving live retail operations.</li>
+              <li>Designed and delivered Daily Sales, Profit &amp; Loss and Sales Analytics reporting modules, enabling data-driven decision-making across business units.</li>
+              <li>Optimised SQL queries, stored procedures and backend logic, achieving up to 40% improvement in application response times.</li>
+              <li>Collaborated with cross-functional teams in an Agile/Scrum environment to deliver scalable, maintainable solutions on time and within scope.</li>
+            </ul>
+            <div class="chips">
+              <span class="chip">10+ POS modules</span><span class="chip">Delivery Management</span><span class="chip">E-Commerce</span><span class="chip">Sales Analytics</span><span class="chip">SQL optimisation</span><span class="chip">REST APIs</span><span class="chip">Stored procedures</span><span class="chip">Agile/Scrum</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </article>
+
+    <article class="job rv">
+      <div class="job-when">
+        <span class="mono">Jan 2025 — Mar 2025</span>
+        <span class="co"><i aria-hidden="true"></i>Awesome Technologies</span>
+        <span class="tag" style="display:block;margin-top:6px;margin-left:16px">Karachi · Internship</span>
+      </div>
+      <div>
+        <h3>.NET Developer Intern</h3>
+        <p class="role-note">First production exposure: desktop client, live APIs and a stored-procedure-backed data layer.</p>
+        <details open>
+          <summary>Responsibilities <span class="sign" aria-hidden="true">+</span></summary>
+          <div>
+            <ul class="job-points">
+              <li>Built a Windows desktop application consuming multiple REST APIs with robust error handling and a stored-procedure-backed data layer.</li>
+              <li>Optimised SQL queries and API endpoints, delivering measurable reductions in system response times.</li>
+              <li>Diagnosed and resolved production bugs, working with senior developers to maintain stable API-to-database communication.</li>
+            </ul>
+            <div class="chips">
+              <span class="chip">Windows desktop app</span><span class="chip">REST API integration</span><span class="chip">Stored procedures</span><span class="chip">SQL/API optimisation</span><span class="chip">Production debugging</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============== STACK ============== -->
+<section class="section wrap" id="stack">
+  <div class="section-head rv">
+    <div class="kicker"><span class="mono">Technical stack</span></div>
+    <h2>Tools I reach for, grouped by what they solve.</h2>
+  </div>
+  <div class="stack-grid">
+    <div class="stack-col rv">
+      <h3>Backend</h3>
+      <ul>
+        <li>C#</li><li>.NET Core</li><li>.NET Framework</li><li>ASP.NET Core MVC</li><li>Entity Framework Core</li><li>REST API design</li><li>JWT authentication</li><li>Repository pattern</li>
+      </ul>
+    </div>
+    <div class="stack-col rv">
+      <h3>Frontend</h3>
+      <ul>
+        <li>Angular</li><li>ReactJS</li><li>JavaScript</li><li>jQuery</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li>
+      </ul>
+    </div>
+    <div class="stack-col rv">
+      <h3>Database</h3>
+      <ul>
+        <li>SQL Server</li><li>MySQL</li><li>Stored procedures</li><li>Query optimisation</li><li>SQL injection prevention</li>
+      </ul>
+    </div>
+    <div class="stack-col rv">
+      <h3>Engineering</h3>
+      <ul>
+        <li>Git</li><li>GitHub</li><li>TortoiseSVN</li><li>Unit testing</li><li>API security</li><li>Input validation</li><li>Agile / Scrum</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============== ABOUT ============== -->
+<section class="section wrap about" id="about">
+  <div class="about-grid">
+    <div class="rv">
+      <div class="kicker" style="display:flex;align-items:baseline;gap:14px;margin-bottom:18px"><span class="mono">About</span></div>
+      <h2>An engineer focused on systems that work under pressure.</h2>
+      <p class="lead">Results-driven .NET Full-Stack Developer with professional experience building production web applications across fraud management, POS, delivery and e-commerce systems. My focus is clean architecture, secure APIs, database performance and maintainable software.</p>
+    </div>
+    <div class="facts rv">
+      <div class="fact">
+        <span class="mono">Location</span>
+        <p>Karachi, Pakistan</p>
+      </div>
+      <div class="fact">
+        <span class="mono">Education</span>
+        <p>B.Sc. Software Engineering<span>Virtual University of Pakistan — expected 2028</span></p>
+      </div>
+      <div class="fact">
+        <span class="mono">Diploma</span>
+        <p>Advanced Diploma in Software Engineering<span>Aptech Learning, Karachi</span></p>
+      </div>
+      <div class="fact">
+        <span class="mono">Currently</span>
+        <p>Software Developer at Ciphertronix<span>Fraud risk management systems</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== ACHIEVEMENTS ============== -->
+<section class="section wrap">
+  <div class="section-head rv">
+    <div class="kicker"><span class="mono">Recognition</span></div>
+  </div>
+  <div class="awards">
+    <div class="award rv">
+      <span class="mono">Feb 2026</span>
+      <div>
+        <h3>Performance Excellence Award</h3>
+        <p>Out2Sol — recognised for consistent high-quality delivery and measurable system improvements.</p>
+      </div>
+    </div>
+    <div class="award rv">
+      <span class="mono">Dec 2025</span>
+      <div>
+        <h3>Star of the Month</h3>
+        <p>Out2Sol — awarded for outstanding contributions to key project milestones.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CONTACT ============== -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kicker" style="display:flex;align-items:baseline;gap:14px;margin-bottom:20px"><span class="mono">Contact</span></div>
+      <h2>Have a system worth building?</h2>
+      <p class="lead">Whether you're hiring, collaborating, or discussing a technical problem, I'd be happy to connect.</p>
+      <div class="contact-actions">
+        <a class="btn btn-solid" href="mailto:muhammadmoiz.net@gmail.com">Email me</a>
+        <a class="btn btn-line" href="https://www.linkedin.com/in/m-moiz-a4a378258" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn btn-line" href="Muhammad_Moiz_CV.pdf" download>Download résumé</a>
+      </div>
+      <div class="contact-list">
+        <div>
+          <span class="mono">Email</span>
+          <a href="mailto:muhammadmoiz.net@gmail.com">muhammadmoiz.net@gmail.com</a>
+        </div>
+        <div>
+          <span class="mono">Phone</span>
+          <a href="tel:+923121158240">+92 312 1158240</a>
+        </div>
+        <div>
+          <span class="mono">Based in</span>
+          <p>Karachi, Pakistan</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <b>Muhammad Moiz</b>
+      <p>.NET Full-Stack Developer · Karachi, Pakistan</p>
+    </div>
+    <div class="foot-links">
+      <a href="https://www.linkedin.com/in/m-moiz-a4a378258" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:muhammadmoiz.net@gmail.com">Email</a>
+      <a href="Muhammad_Moiz_CV.pdf" download>Résumé</a>
+    </div>
+    <p style="font-size:var(--fs-sm);color:var(--faint)">© 2026 Muhammad Moiz</p>
+  </div>
+</footer>
+
+<!-- ============== CASE STUDY SHEET ============== -->
+<div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="case-title" hidden>
+  <div class="case-scrim" data-close></div>
+  <div class="case-sheet" role="document">
+    <div class="case-top">
+      <span class="mono" id="case-eyebrow">Case study</span>
+      <button class="case-close" id="case-close" data-close>Close <span aria-hidden="true">✕</span></button>
+    </div>
+    <div class="case-body" id="case-body"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- nav compact + active link ---------- */
+  var nav = document.getElementById('nav');
+  var onScroll = function(){
+    if(window.scrollY > 12) nav.classList.add('is-stuck'); else nav.classList.remove('is-stuck');
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  var targets = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window && targets.length){
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting) return;
+        links.forEach(function(a){ a.classList.toggle('is-active', a.getAttribute('href') === '#'+e.target.id); });
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    targets.forEach(function(t){ spy.observe(t); });
+  }
+
+  /* ---------- mobile menu ---------- */
+  var burger = document.getElementById('burger');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('menu-open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  document.querySelectorAll('#mobile-menu a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('menu-open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---------- reveals ---------- */
+  var rv = document.querySelectorAll('.rv');
+  if(reduced || !('IntersectionObserver' in window)){
+    rv.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    },{rootMargin:'0px 0px -8% 0px', threshold:.08});
+    rv.forEach(function(el){ io.observe(el); });
+  }
+
+  /* ---------- count up ---------- */
+  var counters = document.querySelectorAll('.count');
+  var runCount = function(el){
+    var to = parseFloat(el.dataset.to) || 0;
+    var pre = el.dataset.prefix || '';
+    var suf = el.dataset.suffix || '';
+    if(reduced){ el.textContent = pre + to + suf; return; }
+    var start = null, dur = 1100;
+    var step = function(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start)/dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = pre + Math.round(to * eased) + suf;
+      if(p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  if('IntersectionObserver' in window){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ runCount(e.target); cio.unobserve(e.target); } });
+    },{threshold:.6});
+    counters.forEach(function(c){ cio.observe(c); });
+  } else {
+    counters.forEach(runCount);
+  }
+
+  /* ---------- case studies ---------- */
+  var CASES = {
+    case1: {
+      eyebrow: 'Case study 01 — Enterprise software',
+      title: 'Fraud Risk Management Platform',
+      lead: 'Fraud risk management for high-volume transaction systems: data drift reporting, data-source monitoring, fraud rule workflows, validation and transaction investigation.',
+      role: 'Software Developer, Ciphertronix — backend services in ASP.NET Core and C#, SQL Server data layer, and Angular interfaces. May 2026 – present.',
+      challenge: [
+        'Fraud decisions are only as good as the data behind them. Source feeds arrive at different times, in different volumes, and degrade quietly — a duplicate batch or a silent gap in a sequence can skew risk scoring long before anyone notices.',
+        'At the same time, validation and processing had to keep pace with millions of transactions per day, and rule configuration was complex enough that the interface itself was a source of error.'
+      ],
+      approach: [
+        'Designed the Data Drift Reporting module around configurable validation: drift detection, filtering, pagination, reporting and optimised data retrieval, so analysts can narrow down a suspect feed without waiting on full-table scans.',
+        'Built Data Source Monitoring to watch health, freshness, volume, duplicate ratio, sequence gaps and anomalies — turning quiet data degradation into an explicit, reviewable state.',
+        'Enhanced the Fraud Rule Engine with structured rule workflows and redesigned its UI/UX so complex rule configuration is easier to reason about and harder to get wrong.'
+      ],
+      arch: [
+        {b:'Angular', s:'Investigation UI'},
+        {b:'ASP.NET Core', s:'Secure REST APIs'},
+        {b:'Validation layer', s:'C# services'},
+        {b:'SQL Server', s:'Indexed · batched'}
+      ],
+      features: [
+        'Configurable validation rules with drift detection and reporting',
+        'Source health, freshness, volume, duplicate and sequence-gap monitoring',
+        'Anomaly monitoring across data sources',
+        'Structured fraud rule workflows with a redesigned configuration UI',
+        'Secure REST APIs for fraud rules, data quality and transaction investigation',
+        'Server-side filtering and pagination for large result sets'
+      ],
+      impact: [
+        {b:'Millions', s:'Daily transactions handled by the validation and processing workflows'},
+        {b:'6 checks', s:'Monitoring dimensions per source: health, freshness, volume, duplicates, sequence gaps, anomalies'}
+      ],
+      perf: 'Throughput was addressed with optimised SQL, indexing, caching, pagination and batch processing, alongside ongoing debugging and optimisation of backend services and database operations.',
+      stack: ['ASP.NET Core','C#','SQL Server','Angular','REST APIs','JWT Authentication'],
+      note: 'This is client enterprise work. Rule logic, schemas, thresholds and any customer data are confidential and deliberately excluded; the architecture above is a generalised view.'
+    },
+    case2: {
+      eyebrow: 'Case study 02 — Retail systems',
+      title: 'Point of Sale & Delivery Management',
+      lead: 'Production POS and delivery-management platform supporting Dine-In, Drive-Through and Kiosk ordering workflows for restaurant and retail clients.',
+      role: '.NET Full-Stack Developer, Out2Sol — backend APIs, database operations and module delivery across the POS and DMS platform. Apr 2025 – Apr 2026.',
+      challenge: [
+        'One platform had to serve three very different ordering behaviours. A dine-in ticket, a drive-through lane and a self-service kiosk each imply different timing, different staff handoffs and different failure modes, but they all settle into the same order, inventory and reporting tables.',
+        'On the delivery side, last-mile logistics and order tracking were slowing the cycle from order placed to order out the door.'
+      ],
+      approach: [
+        'Developed and maintained 10+ core POS modules covering order management, inventory and transactional workflows.',
+        'Engineered a Delivery Management System that streamlined last-mile logistics and order tracking.',
+        'Built and integrated REST APIs in C#/ASP.NET Core connecting backend services to client-facing applications, with stored procedures maintained for transactional and reporting operations.',
+        'Optimised SQL queries, stored procedures and backend logic across production systems.'
+      ],
+      arch: [
+        {b:'POS clients', s:'Dine-in · Drive-through · Kiosk'},
+        {b:'ASP.NET Core', s:'REST APIs'},
+        {b:'Order & DMS services', s:'C#'},
+        {b:'SQL Server', s:'Stored procedures'}
+      ],
+      features: [
+        'Order management across Dine-In, Drive-Through and Kiosk channels',
+        'Delivery Management System with order tracking and last-mile logistics',
+        'Inventory and transactional workflow modules',
+        'Daily Sales, Profit & Loss and Sales Analytics reporting',
+        'REST API integration between backend services and client applications'
+      ],
+      impact: [
+        {b:'~30%', s:'Reduction in order-processing time after the Delivery Management work'},
+        {b:'40%', s:'Improvement in application response times from SQL and backend optimisation'},
+        {b:'10+', s:'Production POS modules developed and maintained'},
+        {b:'3', s:'Ordering channels supported by a single platform'}
+      ],
+      perf: 'Gains came from query and stored-procedure optimisation plus backend logic changes, measured against production response times rather than synthetic benchmarks.',
+      stack: ['C#','ASP.NET Core','REST APIs','SQL Server','jQuery','Bootstrap','Agile/Scrum'],
+      note: 'Delivered for restaurant and retail clients of Out2Sol. Client names, business data and internal schemas are not disclosed.'
+    },
+    case3: {
+      eyebrow: 'Case study 03 — E-commerce',
+      title: 'E-Commerce Product Management',
+      lead: 'Product, category and inventory management platform with real-time updates and enterprise reporting, serving live retail operations.',
+      role: '.NET Full-Stack Developer, Out2Sol — product catalogue, category management, inventory modules and the reporting layer behind them.',
+      challenge: [
+        'A catalogue that is edited while it is being sold from cannot go stale. Category changes, product edits and stock movements all have to land quickly and stay consistent for business-critical retail operations.'
+      ],
+      approach: [
+        'Delivered product, category and inventory management modules with real-time updates.',
+        'Applied clean architecture with stored-procedure-optimised data access for read-heavy catalogue and reporting paths.',
+        'Built enterprise-grade reporting dashboards on top of the same data layer.'
+      ],
+      arch: [
+        {b:'jQuery / Bootstrap', s:'Admin UI'},
+        {b:'ASP.NET Core MVC', s:'Controllers'},
+        {b:'Data access layer', s:'Stored procedures'},
+        {b:'SQL Server', s:'Catalogue · inventory'}
+      ],
+      features: [
+        'Dynamic product catalogue with category management',
+        'Real-time inventory updates',
+        'Enterprise-grade reporting dashboards',
+        'Stored-procedure-optimised data access'
+      ],
+      impact: [
+        {b:'Live', s:'Deployed into active retail operations rather than a staging environment'},
+        {b:'Real-time', s:'Inventory updates reflected across catalogue and reporting'}
+      ],
+      perf: 'Read paths were kept fast by pushing set-based work into stored procedures and keeping the data access layer thin.',
+      stack: ['ASP.NET Core MVC','SQL Server','Stored Procedures','jQuery','Bootstrap'],
+      note: 'Client retail data and schema details are not disclosed.'
+    },
+    case4: {
+      eyebrow: 'Case study 04 — Media platform',
+      title: 'Video Uploading Platform',
+      lead: 'Full-featured video platform with authentication, video upload, categorisation, likes, comments and content moderation.',
+      role: 'Sole developer — architecture, data model, APIs and interface.',
+      challenge: [
+        'Media platforms get heavy fast. Listing, filtering and engagement queries all touch the same growing set of records, and without a disciplined data access layer the query surface sprawls until every new feature costs a full-table scan.'
+      ],
+      approach: [
+        'Structured the application around the Repository Pattern to keep data access in one place and testable.',
+        'Implemented scalable data access with Entity Framework Core and optimised query design for high-volume media content.',
+        'Built authentication, upload, categorisation, likes, comments and moderation as distinct, well-scoped modules.'
+      ],
+      arch: [
+        {b:'ASP.NET Core MVC', s:'Views & controllers'},
+        {b:'REST APIs', s:'Engagement · upload'},
+        {b:'Repository layer', s:'EF Core'},
+        {b:'SQL Server', s:'Media metadata'}
+      ],
+      features: [
+        'User authentication',
+        'Video upload and categorisation',
+        'Likes and comments',
+        'Content moderation workflow',
+        'Repository Pattern data access with EF Core'
+      ],
+      impact: [
+        {b:'Clean', s:'Repository Pattern architecture keeping data access isolated and testable'},
+        {b:'Tuned', s:'Query design aimed at high-volume media content'}
+      ],
+      perf: 'Query design was the focus rather than raw infrastructure: keeping list and engagement reads efficient as the content set grows.',
+      stack: ['ASP.NET Core MVC','Entity Framework Core','REST APIs','Repository Pattern','SQL Server'],
+      note: ''
+    }
+  };
+
+  var sheet = document.getElementById('case');
+  var body = document.getElementById('case-body');
+  var eyebrow = document.getElementById('case-eyebrow');
+  var closeBtn = document.getElementById('case-close');
+  var lastFocus = null;
+
+  var esc = function(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); };
+
+  var section = function(label, html){
+    return '<div class="case-sec"><span class="mono">'+label+'</span><div>'+html+'</div></div>';
+  };
+
+  var render = function(key){
+    var c = CASES[key];
+    if(!c) return;
+    eyebrow.textContent = c.eyebrow;
+    var html = '';
+    html += '<h3 id="case-title">'+esc(c.title)+'</h3>';
+    html += '<p class="lead">'+esc(c.lead)+'</p>';
+    html += section('Role', '<p>'+esc(c.role)+'</p>');
+    html += section('Challenge', c.challenge.map(function(p){ return '<p>'+esc(p)+'</p>'; }).join(''));
+    html += section('Approach', c.approach.map(function(p){ return '<p>'+esc(p)+'</p>'; }).join(''));
+
+    var archHtml = '<div class="arch"><div class="arch-row">';
+    archHtml += '<div class="arch-box"><b>'+esc(c.arch[0].b)+'</b><span>'+esc(c.arch[0].s)+'</span></div>';
+    archHtml += '</div><div class="arch-flow">↓</div><div class="arch-row">';
+    archHtml += '<div class="arch-box"><b>'+esc(c.arch[1].b)+'</b><span>'+esc(c.arch[1].s)+'</span></div>';
+    archHtml += '<div class="arch-box"><b>'+esc(c.arch[2].b)+'</b><span>'+esc(c.arch[2].s)+'</span></div>';
+    archHtml += '</div><div class="arch-flow">↓</div><div class="arch-row">';
+    archHtml += '<div class="arch-box"><b>'+esc(c.arch[3].b)+'</b><span>'+esc(c.arch[3].s)+'</span></div>';
+    archHtml += '</div></div>';
+    html += section('Architecture', archHtml);
+
+    html += section('Key features', '<ul class="case-list">'+c.features.map(function(f){ return '<li>'+esc(f)+'</li>'; }).join('')+'</ul>');
+
+    var impactHtml = '<div class="impact-grid">'+c.impact.map(function(i){
+      return '<div><b>'+esc(i.b)+'</b><span>'+esc(i.s)+'</span></div>';
+    }).join('')+'</div><p style="margin-top:18px">'+esc(c.perf)+'</p>';
+    html += section('Impact', impactHtml);
+
+    html += section('Stack', '<div class="stack-line">'+c.stack.map(function(s){ return '<span class="tag">'+esc(s)+'</span>'; }).join('')+'</div>');
+
+    if(c.note){ html += '<p class="note">'+esc(c.note)+'</p>'; }
+    body.innerHTML = html;
+    sheet.setAttribute('aria-labelledby','case-title');
+  };
+
+  var open = function(key, trigger){
+    lastFocus = trigger || document.activeElement;
+    render(key);
+    sheet.hidden = false;
+    document.body.classList.add('locked');
+    requestAnimationFrame(function(){ sheet.classList.add('is-open'); });
+    closeBtn.focus();
+  };
+
+  var close = function(){
+    sheet.classList.remove('is-open');
+    document.body.classList.remove('locked');
+    var done = function(){ sheet.hidden = true; };
+    if(reduced){ done(); } else { setTimeout(done, 300); }
+    if(lastFocus) lastFocus.focus();
+  };
+
+  document.querySelectorAll('.case-open').forEach(function(btn){
+    btn.addEventListener('click', function(){ open(btn.dataset.case, btn); });
+  });
+  sheet.addEventListener('click', function(e){
+    if(e.target.hasAttribute('data-close')) close();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && !sheet.hidden) close();
+    if(e.key === 'Tab' && !sheet.hidden){
+      var f = sheet.querySelectorAll('a[href],button:not([disabled])');
+      if(!f.length) return;
+      var first = f[0], last = f[f.length-1];
+      if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+      else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+    }
+  });
+
+  /* ---------- experience: details open on desktop, collapsed on mobile ---------- */
+  var mq = window.matchMedia('(max-width: 860px)');
+  var syncDetails = function(){
+    document.querySelectorAll('.job details').forEach(function(d, i){
+      d.open = mq.matches ? (i === 0) : true;
+    });
+  };
+  syncDetails();
+  if(mq.addEventListener) mq.addEventListener('change', syncDetails);
+  else if(mq.addListener) mq.addListener(syncDetails);
+})();
+</script>
+</body>
+</html>
