@@ -660,10 +660,106 @@ footer{border-top:0}
 @media (prefers-reduced-motion:reduce){
   body::before,.pulse{animation:none}
 }
+
+/* ============ MOTION & PERFORMANCE LAYER (overrides above) ============ */
+/* perf: no filter on the animated background; backdrop blur only on small/fixed surfaces */
+body::before{filter:none;will-change:transform;animation:drift 32s ease-in-out infinite alternate}
+#work .project,#experience .job,#stack .stack-col,#about .facts,#recognition .award,.strip-in>.strip-item,#contact .contact-card,.panel,.btn-line{
+  -webkit-backdrop-filter:none;backdrop-filter:none}
+:root{--glass:rgba(255,255,255,.6)}
+
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+
+/* page load */
+body{animation:pageIn .7s var(--ease) both}
+@keyframes pageIn{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+.nav-in{animation:rise .8s var(--ease) both}
+.hero-pill{animation:rise .8s var(--ease) .1s both}
+.hero h1{animation:rise .9s var(--ease) .2s both}
+.hero .lead{animation:rise .9s var(--ease) .35s both}
+.hero-stack{animation:rise .9s var(--ease) .45s both}
+.hero-actions{animation:rise .9s var(--ease) .55s both}
+.hero .diagram{animation:rise 1s var(--ease) .4s both}
+.diagram .node{animation:pop .6s var(--ease) both}
+.diagram .node:nth-of-type(1){animation-delay:.7s}
+.diagram .node:nth-of-type(2){animation-delay:.85s}
+.diagram .node:nth-of-type(3){animation-delay:1s}
+.diagram .node:nth-of-type(4){animation-delay:1.15s}
+.diagram .node.is-key{animation:pop .6s var(--ease) .85s both,keyGlow 3s ease-in-out 2s infinite}
+@keyframes keyGlow{50%{box-shadow:inset 2px 0 0 var(--accent),0 0 0 6px rgba(31,71,184,.10)}}
+
+/* scroll reveal: richer + staggered */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0ms)}
+.rv.rv-left{transform:translateX(-40px)}
+.rv.rv-right{transform:translateX(40px)}
+.rv.rv-scale{transform:translateY(24px) scale(.96)}
+.rv.in{opacity:1;transform:none}
+
+/* scroll progress */
+.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:150;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),#7C5CFF,#0EA5B9);pointer-events:none}
+
+/* nav hides on scroll down, returns on scroll up */
+.nav{transition:transform .45s var(--ease)}
+.nav.nav-hide{transform:translateY(-110%)}
+
+/* hover depth + cursor spotlight on cards */
+.strip-in>.strip-item,#stack .stack-col,#recognition .award,#experience .job,#work .project{position:relative;transition:transform .45s var(--ease),box-shadow .45s var(--ease),background-color .3s}
+.strip-in>.strip-item,#stack .stack-col,#recognition .award,#work .project{overflow:hidden}
+.strip-in>.strip-item:hover,#stack .stack-col:hover,#recognition .award:hover{transform:translateY(-6px);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 24px 48px -22px rgba(31,71,184,.35)}
+#experience .job:hover,#work .project:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 28px 60px -30px rgba(31,71,184,.35)}
+.spot::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(124,92,255,.11),transparent 60%)}
+.spot:hover::after{opacity:1}
+.btn-solid:hover,.nav-cta:hover{transform:translateY(-2px)}
+
+/* tech marquee */
+.marquee{overflow:hidden;padding-block:6px 26px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee-track{display:flex;gap:12px;width:max-content;animation:marquee 38s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee span{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.62);border:1px solid var(--glass-line);font-size:var(--fs-sm);font-weight:500;color:var(--ink-soft);white-space:nowrap;box-shadow:0 6px 16px -12px rgba(20,30,90,.3)}
+.marquee span::before{content:"";width:6px;height:6px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#7C5CFF)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* experience timeline */
+#experience .tl{position:relative;padding-left:34px}
+#experience .tl::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;border-radius:2px;background:linear-gradient(180deg,var(--accent),#7C5CFF 50%,rgba(124,92,255,.1))}
+#experience .job::before{content:"";position:absolute;left:-31px;top:34px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--accent);box-shadow:0 0 0 5px rgba(31,71,184,.12)}
+#experience .job.now::before{background:var(--accent);animation:pulseDot 2.4s infinite}
+@keyframes pulseDot{70%{box-shadow:0 0 0 10px rgba(31,71,184,0)}}
+.job-points.clamp li:nth-child(n+4){display:none}
+.more-btn{margin-top:14px;display:inline-flex;align-items:center;gap:8px;font-size:var(--fs-sm);font-weight:500;color:var(--accent);padding:6px 12px;border-radius:999px;background:rgba(31,71,184,.08);transition:background .2s}
+.more-btn:hover{background:rgba(31,71,184,.15)}
+
+/* back to top */
+.to-top{position:fixed;right:clamp(16px,3vw,32px);bottom:clamp(16px,3vw,32px);z-index:95;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.72);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--glass-line);box-shadow:var(--glass-shadow);
+  color:var(--ink);opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;transition:opacity .35s var(--ease),transform .35s var(--ease),background .2s}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{background:var(--ink);color:#fff}
+
+@media (max-width:860px){
+  #experience .tl{padding-left:24px}
+  #experience .tl::before{left:5px}
+  #experience .job::before{left:-25px;top:28px;width:12px;height:12px}
+  .rv.rv-left,.rv.rv-right{transform:translateY(30px)}
+}
+@media (hover:none){.spot::after{display:none}}
+@media (prefers-reduced-motion:reduce){
+  body,.nav-in,.hero-pill,.hero h1,.hero .lead,.hero-stack,.hero-actions,.hero .diagram,.diagram .node,.marquee-track,#experience .job.now::before{animation:none!important}
+  .rv,.rv.rv-left,.rv.rv-right,.rv.rv-scale{opacity:1;transform:none}
+  .progress{display:none}
+}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<button class="to-top" id="to-top" aria-label="Back to top"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
 <!-- ============== NAV ============== -->
 <header class="nav" id="nav">
@@ -719,7 +815,7 @@ footer{border-top:0}
       </div>
     </div>
 
-    <div class="diagram rv" aria-hidden="true">
+    <div class="diagram" aria-hidden="true">
       <div class="diagram-head">
         <span class="mono">Request path</span>
         <span class="mono">Typical stack</span>
@@ -740,6 +836,8 @@ footer{border-top:0}
 </section>
 
 <!-- ============== CREDIBILITY ============== -->
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>C#</span><span>.NET Core</span><span>ASP.NET Core</span><span>ASP.NET MVC</span><span>Entity Framework Core</span><span>SQL Server</span><span>Stored Procedures</span><span>REST APIs</span><span>JWT Auth</span><span>Angular</span><span>ReactJS</span><span>jQuery</span><span>Bootstrap</span><span>Git</span><span>Agile / Scrum</span><span>C#</span><span>.NET Core</span><span>ASP.NET Core</span><span>ASP.NET MVC</span><span>Entity Framework Core</span><span>SQL Server</span><span>Stored Procedures</span><span>REST APIs</span><span>JWT Auth</span><span>Angular</span><span>ReactJS</span><span>jQuery</span><span>Bootstrap</span><span>Git</span><span>Agile / Scrum</span></div></div>
+
 <section class="strip" aria-label="At a glance">
   <div class="wrap strip-in">
     <div class="strip-item"><b>2+</b><span>Years of professional experience</span></div>
@@ -1196,7 +1294,7 @@ footer{border-top:0}
 <!-- ============== CASE STUDY SHEET ============== -->
 <div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="case-title" hidden>
   <div class="case-scrim" data-close></div>
-  <div class="case-sheet" role="document">
+  <div class="case-sheet" role="document" data-lenis-prevent>
     <div class="case-top">
       <span class="mono" id="case-eyebrow">Case study</span>
       <button class="case-close" id="case-close" data-close>Close <span aria-hidden="true">✕</span></button>
@@ -1205,6 +1303,97 @@ footer{border-top:0}
   </div>
 </div>
 
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js" defer></script>
+<script>
+/* motion layer: runs before the main script so reveal classes exist when its observer starts */
+(function(){
+  "use strict";
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function(s,c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
+
+  /* reveal targets + direction variants */
+  $('.strip-item,.marquee').forEach(function(el){ el.classList.add('rv'); });
+  $('.project-meta').forEach(function(el){ el.classList.add('rv-left'); });
+  $('.project-body').forEach(function(el){ el.classList.add('rv-right'); });
+  $('.preview,.metric,.award,.stack-col').forEach(function(el){ el.classList.add('rv-scale'); });
+  /* stagger siblings */
+  ['.strip-in','.metrics','.stack-grid','.awards','.tl'].forEach(function(sel){
+    $(sel).forEach(function(group){
+      $('.rv', group).forEach(function(el,i){ el.style.setProperty('--d', (i*110)+'ms'); });
+    });
+  });
+
+  /* cursor spotlight */
+  $('.strip-item,.stack-col,.award,.job,#work .project').forEach(function(el){
+    el.classList.add('spot');
+    el.addEventListener('pointermove', function(e){
+      var r = el.getBoundingClientRect();
+      el.style.setProperty('--mx', (e.clientX - r.left)+'px');
+      el.style.setProperty('--my', (e.clientY - r.top)+'px');
+    });
+  });
+
+  /* long bullet lists: show 3, expand on demand */
+  $('.job-points').forEach(function(ul){
+    var n = ul.children.length;
+    if(n <= 3) return;
+    ul.classList.add('clamp');
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'more-btn'; b.setAttribute('aria-expanded','false');
+    b.textContent = 'Show all ' + n + ' highlights';
+    b.addEventListener('click', function(){
+      var open = !ul.classList.toggle('clamp');
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      b.textContent = open ? 'Show less' : 'Show all ' + n + ' highlights';
+    });
+    ul.parentNode.insertBefore(b, ul.nextSibling);
+  });
+
+  /* progress bar, hide-on-scroll nav, back-to-top: one rAF-throttled scroll handler */
+  var bar = document.getElementById('progress'), nav = document.getElementById('nav'), toTop = document.getElementById('to-top');
+  var lastY = window.scrollY, ticking = false;
+  var onScroll = function(){
+    var y = window.scrollY, max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? y/max : 0) + ')';
+    if(nav.classList.contains('menu-open') || y < 240 || y < lastY - 4) nav.classList.remove('nav-hide');
+    else if(y > lastY + 4) nav.classList.add('nav-hide');
+    toTop.classList.toggle('show', y > 700);
+    lastY = y; ticking = false;
+  };
+  window.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
+  onScroll();
+
+  /* smooth scroll: Lenis when it loads, native smooth scrolling otherwise */
+  var lenis = null;
+  var go = function(target){
+    if(lenis){ lenis.scrollTo(target, {offset: target === 0 ? 0 : -90, duration: 1.2}); }
+    else if(target === 0){ window.scrollTo({top:0, behavior: reduced ? 'auto' : 'smooth'}); }
+    else { target.scrollIntoView({behavior: reduced ? 'auto' : 'smooth'}); }
+  };
+  toTop.addEventListener('click', function(){ go(0); });
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if(!a) return;
+    var id = a.getAttribute('href');
+    if(id === '#' || id === '#main') return;
+    var t = id === '#top' ? 0 : document.querySelector(id);
+    if(t === null) return;
+    e.preventDefault();
+    go(t);
+    if(history.replaceState) history.replaceState(null, '', id);
+  });
+  window.addEventListener('load', function(){
+    if(reduced || typeof window.Lenis !== 'function') return;
+    lenis = new window.Lenis({duration: 1.15, smoothWheel: true});
+    var raf = function(t){ lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+    /* pause page scrolling while the case-study sheet is open */
+    new MutationObserver(function(){
+      if(document.body.classList.contains('locked')) lenis.stop(); else lenis.start();
+    }).observe(document.body, {attributes:true, attributeFilter:['class']});
+  });
+})();
+</script>
 <script>
 (function(){
   "use strict";
