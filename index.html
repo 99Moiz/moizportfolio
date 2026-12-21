@@ -4,23 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muhammad Moiz | .NET Full-Stack Developer, Karachi</title>
-<meta name="description" content=".NET Full-Stack Developer in Karachi with 2+ years building production C#, ASP.NET Core, SQL Server and Angular systems for fraud risk, POS and e-commerce.">
+<meta name="description" content=".NET Full-Stack Developer in Karachi with 2+ years building production C#, ASP.NET Core, SQL Server and Angular systems for fraud risk, retail ERP, POS and e-commerce.">
 <meta name="author" content="Muhammad Moiz">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
-<meta name="theme-color" content="#EEF1F8">
-<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#090a16">
+<meta name="color-scheme" content="dark">
 <meta name="format-detection" content="telephone=no">
 <link rel="canonical" href="https://moizdev.vercel.app/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231F47B8'/%3E%3Cstop offset='1' stop-color='%235B3FD1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='41' font-family='Segoe UI,Arial,sans-serif' font-size='26' font-weight='700' fill='%23fff' text-anchor='middle'%3EMM%3C/text%3E%3C/svg%3E">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple.png">
 
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Muhammad Moiz">
 <meta property="og:title" content="Muhammad Moiz | .NET Full-Stack Developer">
-<meta property="og:description" content="Building reliable software for complex business systems: production .NET applications across fraud risk management, POS, delivery and e-commerce.">
+<meta property="og:description" content="Building reliable software for complex business systems across fraud risk management, retail ERP, POS and e-commerce.">
 <meta property="og:url" content="https://moizdev.vercel.app/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://moizdev.vercel.app/og-image.png">
+<meta property="og:image" content="https://moizdev.vercel.app/assets/social.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Muhammad Moiz, .NET Full-Stack Developer, Karachi">
@@ -29,12 +29,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Muhammad Moiz | .NET Full-Stack Developer">
 <meta name="twitter:description" content="Building reliable software for complex business systems with C#, ASP.NET Core, SQL Server and Angular.">
-<meta name="twitter:image" content="https://moizdev.vercel.app/og-image.png">
+<meta name="twitter:image" content="https://moizdev.vercel.app/assets/social.jpg">
 <meta name="twitter:image:alt" content="Muhammad Moiz, .NET Full-Stack Developer, Karachi">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -53,7 +52,7 @@
       "name": "Muhammad Moiz | .NET Full-Stack Developer",
       "isPartOf": { "@id": "https://moizdev.vercel.app/#website" },
       "mainEntity": { "@id": "https://moizdev.vercel.app/#person" },
-      "dateModified": "2026-12-07"
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "Person",
@@ -63,7 +62,7 @@
       "familyName": "Moiz",
       "jobTitle": ".NET Full-Stack Developer",
       "description": ".NET Full-Stack Developer building production systems with C#, ASP.NET Core, SQL Server and Angular.",
-      "image": "https://moizdev.vercel.app/og-image.png",
+      "image": "https://moizdev.vercel.app/assets/social.jpg",
       "email": "mailto:muhammadmoiz.net@gmail.com",
       "telephone": "+92-312-1158240",
       "url": "https://moizdev.vercel.app/",
@@ -80,1635 +79,333 @@
   ]
 }
 </script>
-<style>
-/* ============ TOKENS ============ */
-:root{
-  --paper:#FBFAF8;
-  --paper-2:#F5F3EF;
-  --ink:#15161A;
-  --ink-soft:#3A3C42;
-  --muted:#6E7076;
-  --faint:#9B9CA1;
-  --rule:#E4E1DB;
-  --rule-strong:#D3CFC7;
-  --accent:#1F47B8;
-  --accent-wash:#EDF0FA;
-  --ok:#2F7A55;
-  --warn:#A3762A;
-
-  --fs-display:clamp(2.55rem,6.1vw,4.6rem);
-  --fs-h2:clamp(1.85rem,3.4vw,2.65rem);
-  --fs-h3:clamp(1.35rem,2.2vw,1.85rem);
-  --fs-lead:clamp(1.03rem,1.45vw,1.19rem);
-  --fs-body:1rem;
-  --fs-sm:.875rem;
-  --fs-xs:.75rem;
-
-  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-
-  --gut:clamp(20px,4.5vw,56px);
-  --maxw:1280px;
-  --sec-y:clamp(72px,9vw,132px);
-  --ease:cubic-bezier(.22,.61,.36,1);
-}
-
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-html:focus-within{scroll-behavior:smooth}
-body{
-  margin:0;background:var(--paper);color:var(--ink);
-  font-family:var(--sans);font-size:var(--fs-body);line-height:1.6;
-  font-weight:400;letter-spacing:-.006em;
-  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
-}
-img,svg{display:block;max-width:100%}
-h1,h2,h3,h4{margin:0;font-weight:500;letter-spacing:-.028em;line-height:1.07}
-p{margin:0}
-a{color:inherit;text-decoration:none}
-ul{margin:0;padding:0;list-style:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-::selection{background:var(--accent);color:#fff}
-
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
-
-.skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--ink);color:var(--paper);padding:12px 18px;font-size:var(--fs-sm)}
-.skip:focus{left:12px;top:12px}
-
-/* ============ PRIMITIVES ============ */
-.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding-inline:var(--gut)}
-
-.mono{font-family:var(--mono);font-size:var(--fs-xs);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);font-weight:400}
-.lead{font-size:var(--fs-lead);line-height:1.62;color:var(--ink-soft);letter-spacing:-.012em;max-width:60ch}
-.dim{color:var(--muted)}
-.measure{max-width:66ch}
-
-.rule{height:1px;background:var(--rule);border:0;margin:0}
-
-/* section scaffold: index number sits in the left margin like a technical publication */
-.section{padding-block:var(--sec-y);border-top:1px solid var(--rule)}
-.section-head{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-bottom:clamp(38px,5vw,64px)}
-.section-head .kicker{display:flex;align-items:baseline;gap:14px}
-.section-head .kicker::after{content:"";flex:1;height:1px;background:var(--rule)}
-.section-head h2{font-size:var(--fs-h2)}
-.section-head .lead{margin-top:4px}
-
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:10px;
-  height:46px;padding:0 22px;border:1px solid var(--ink);
-  font-size:var(--fs-sm);font-weight:500;letter-spacing:-.01em;
-  transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease);
-}
-.btn-solid{background:var(--ink);color:var(--paper)}
-.btn-solid:hover{background:var(--accent);border-color:var(--accent)}
-.btn-line{border-color:var(--rule-strong);color:var(--ink)}
-.btn-line:hover{border-color:var(--ink)}
-.btn:active{transform:translateY(1px)}
-
-.tag{font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;color:var(--muted);white-space:nowrap}
-
-/* ============ NAV ============ */
-.nav{position:sticky;top:0;z-index:90;background:rgba(251,250,248,.86);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .25s var(--ease),background .25s var(--ease)}
-.nav.is-stuck{border-bottom-color:var(--rule)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px;transition:height .28s var(--ease)}
-.nav.is-stuck .nav-in{height:60px}
-.brand{display:flex;align-items:baseline;gap:12px;font-weight:500;letter-spacing:-.02em}
-.brand .dot{width:7px;height:7px;background:var(--accent);flex:none;transform:translateY(-1px)}
-.brand small{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
-.nav-links{display:flex;align-items:center;gap:clamp(18px,2.4vw,32px)}
-.nav-links a{font-size:var(--fs-sm);color:var(--muted);position:relative;padding-block:6px;transition:color .18s var(--ease)}
-.nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--ink);transition:right .28s var(--ease)}
-.nav-links a:hover{color:var(--ink)}
-.nav-links a:hover::after{right:0}
-.nav-links a.is-active{color:var(--ink)}
-.nav-links a.is-active::after{right:0;background:var(--accent)}
-.nav-cta{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 15px;border:1px solid var(--rule-strong);font-size:var(--fs-sm);transition:border-color .2s var(--ease),background .2s var(--ease)}
-.nav-cta:hover{border-color:var(--ink);background:var(--paper-2)}
-.nav-right{display:flex;align-items:center;gap:24px}
-.burger{display:none;width:42px;height:42px;margin-right:-10px;align-items:center;justify-content:center}
-.burger span{display:block;width:20px;height:1px;background:var(--ink);position:relative;transition:background .2s}
-.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:1px;background:var(--ink);transition:transform .28s var(--ease)}
-.burger span::before{top:-6px}.burger span::after{top:6px}
-.nav.menu-open .burger span{background:transparent}
-.nav.menu-open .burger span::before{transform:translateY(6px) rotate(45deg)}
-.nav.menu-open .burger span::after{transform:translateY(-6px) rotate(-45deg)}
-.mobile-menu{display:none;border-top:1px solid var(--rule);background:var(--paper)}
-.mobile-menu a{display:flex;align-items:baseline;gap:14px;padding:16px 0;border-bottom:1px solid var(--rule);font-size:1.05rem}
-.mobile-menu a .mono{font-size:.68rem}
-.mobile-menu .btn{width:100%;margin-top:24px}
-
-/* ============ HERO ============ */
-.hero{padding-top:clamp(46px,7vw,88px);padding-bottom:clamp(48px,6vw,80px)}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(32px,5vw,72px);align-items:end}
-.hero h1{font-size:var(--fs-display);letter-spacing:-.04em;max-width:14ch;margin-top:22px}
-.hero .lead{margin-top:26px;max-width:52ch}
-.hero-eyebrow{display:inline-flex;align-items:center;gap:10px}
-.hero-eyebrow .bar{width:26px;height:1px;background:var(--accent)}
-.hero-stack{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:30px;padding-top:18px;border-top:1px solid var(--rule);max-width:52ch}
-.hero-stack .tag+.tag::before{content:"·";margin-right:10px;color:var(--rule-strong)}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-
-/* hero system diagram */
-.diagram{border:1px solid var(--rule);background:
-   linear-gradient(90deg,var(--rule) 1px,transparent 1px) 0 0/ calc(100%/6) 100%,
-   var(--paper);
-  padding:clamp(18px,2.4vw,26px)}
-.diagram-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--rule);margin-bottom:20px}
-.node{border:1px solid var(--rule-strong);background:var(--paper);padding:11px 13px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.node b{font-weight:500;font-size:.9rem;letter-spacing:-.015em}
-.node .tag{font-size:.66rem}
-.node.is-key{border-color:var(--accent);box-shadow:inset 2px 0 0 var(--accent)}
-.connector{height:26px;margin-left:16px;border-left:1px dashed var(--rule-strong);position:relative}
-.connector::after{content:"";position:absolute;left:-3px;bottom:0;width:5px;height:5px;border-right:1px solid var(--rule-strong);border-bottom:1px solid var(--rule-strong);transform:rotate(45deg)}
-.diagram-foot{margin-top:20px;padding-top:14px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-
-/* ============ CREDIBILITY ============ */
-.strip{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule)}
-.strip-in{display:grid;grid-template-columns:repeat(4,1fr)}
-.strip-item{padding:26px 0 26px 26px;border-left:1px solid var(--rule)}
-.strip-item:first-child{padding-left:0;border-left:0}
-.strip-item b{display:block;font-family:var(--mono);font-size:clamp(1.35rem,2.4vw,1.9rem);font-weight:500;letter-spacing:-.03em;color:var(--ink);line-height:1}
-.strip-item span{display:block;margin-top:9px;font-size:var(--fs-sm);color:var(--muted);max-width:22ch;line-height:1.45}
-
-/* ============ WORK ============ */
-.project{padding-block:clamp(56px,7vw,96px);border-top:1px solid var(--rule)}
-.project:first-of-type{border-top:0;padding-top:0}
-.project-grid{display:grid;grid-template-columns:minmax(0,164px) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-.project-meta{display:flex;flex-direction:column;gap:20px;border-top:1px solid var(--ink);padding-top:16px}
-.project-idx{font-family:var(--mono);font-size:1.55rem;font-weight:500;letter-spacing:-.02em;line-height:1;color:var(--ink)}
-.meta-row .mono{display:block;margin-bottom:6px}
-.meta-row p{font-size:var(--fs-sm);color:var(--ink-soft);line-height:1.5}
-.project-body h3{font-size:var(--fs-h3);max-width:20ch}
-.project-body>p{margin-top:16px}
-.highlight{margin-top:26px;padding:16px 0 16px 20px;border-left:2px solid var(--accent);font-size:1.02rem;color:var(--ink);letter-spacing:-.015em;max-width:58ch}
-.stack-line{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:22px}
-.stack-line .tag+.tag::before{content:"·";margin-right:8px;color:var(--rule-strong)}
-.case-open{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-size:var(--fs-sm);font-weight:500;border-bottom:1px solid var(--rule-strong);padding-bottom:5px;transition:border-color .22s var(--ease),color .22s var(--ease)}
-.case-open .arrow{transition:transform .28s var(--ease)}
-.case-open:hover{color:var(--accent);border-color:var(--accent)}
-.case-open:hover .arrow{transform:translateX(4px)}
-.preview{margin-top:clamp(30px,4vw,46px)}
-.preview-cap{display:flex;justify-content:space-between;gap:14px;margin-top:10px;flex-wrap:wrap}
-
-/* ---- abstract UI preview panels ---- */
-.panel{border:1px solid var(--rule);background:var(--paper);overflow:hidden}
-.panel-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 16px;border-bottom:1px solid var(--rule);background:var(--paper-2)}
-.panel-bar .dots{display:flex;gap:5px}
-.panel-bar .dots i{width:6px;height:6px;border:1px solid var(--rule-strong);border-radius:50%}
-.panel-pad{padding:clamp(14px,2vw,22px)}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--rule)}
-.kpi{padding:14px 16px;border-left:1px solid var(--rule)}
-.kpi:first-child{border-left:0}
-.kpi b{display:block;font-family:var(--mono);font-size:1.02rem;font-weight:500;letter-spacing:-.02em}
-.kpi span{font-family:var(--mono);font-size:.63rem;letter-spacing:.07em;text-transform:uppercase;color:var(--faint)}
-.kpi.up b{color:var(--accent)}
-.table{width:100%;border-collapse:collapse;font-size:.78rem}
-.table th{font-family:var(--mono);font-size:.63rem;letter-spacing:.07em;text-transform:uppercase;color:var(--faint);font-weight:400;text-align:left;padding:9px 16px;border-bottom:1px solid var(--rule)}
-.table td{padding:10px 16px;border-bottom:1px solid var(--rule);color:var(--ink-soft);font-family:var(--mono);font-size:.72rem}
-.table tr:last-child td{border-bottom:0}
-.table td:first-child{color:var(--ink)}
-.status{display:inline-flex;align-items:center;gap:7px}
-.status i{width:5px;height:5px;border-radius:50%;background:var(--ok);flex:none}
-.status.w i{background:var(--warn)}
-.status.n i{background:var(--rule-strong)}
-.bar-track{height:5px;background:var(--paper-2);border:1px solid var(--rule);position:relative}
-.bar-fill{position:absolute;inset:0 auto 0 0;background:var(--ink)}
-.bar-fill.acc{background:var(--accent)}
-.spark{width:100%;height:auto}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:0}
-.split>*+*{border-left:1px solid var(--rule)}
-.chan{padding:16px}
-.chan-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
-.ticket{border:1px solid var(--rule);padding:9px 11px;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px;align-items:center}
-.ticket:last-child{margin-bottom:0}
-.ticket b{font-family:var(--mono);font-size:.72rem;font-weight:500}
-.queue-row{display:grid;grid-template-columns:minmax(0,1fr) 96px 74px;gap:14px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--rule)}
-.queue-row:last-child{border-bottom:0}
-.queue-row .name{font-family:var(--mono);font-size:.72rem;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-
-/* ============ METRICS ============ */
-.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--ink)}
-.metric{padding:clamp(26px,3.4vw,42px) clamp(20px,2.6vw,34px);border-left:1px solid var(--rule)}
-.metric:first-child{border-left:0;padding-left:0}
-.metric b{display:block;font-family:var(--mono);font-size:clamp(2.6rem,6.4vw,4.4rem);font-weight:400;letter-spacing:-.05em;line-height:.95;color:var(--ink)}
-.metric h3{margin-top:18px;font-size:1.05rem;font-weight:500}
-.metric p{margin-top:10px;font-size:var(--fs-sm);color:var(--muted);max-width:34ch;line-height:1.55}
-
-/* ============ EXPERIENCE ============ */
-.tl{border-top:1px solid var(--rule)}
-.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding-block:clamp(30px,3.6vw,46px);border-bottom:1px solid var(--rule);position:relative}
-.job-when .mono{display:block}
-.job-when .co{margin-top:10px;font-size:1.02rem;font-weight:500;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
-.job-when .co i{width:6px;height:6px;background:var(--rule-strong);flex:none}
-.job.now .co i{background:var(--accent)}
-.job h3{font-size:1.28rem}
-.job .role-note{margin-top:12px;font-size:var(--fs-sm);color:var(--muted);max-width:56ch}
-.job details{margin-top:18px}
-.job summary{display:none}
-.job-points{display:grid;gap:11px;margin-top:4px}
-.job-points li{display:grid;grid-template-columns:18px 1fr;gap:8px;font-size:var(--fs-sm);color:var(--ink-soft);line-height:1.55;max-width:66ch}
-.job-points li::before{content:"—";color:var(--rule-strong)}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
-.chip{border:1px solid var(--rule);padding:4px 9px;font-family:var(--mono);font-size:.66rem;letter-spacing:.03em;color:var(--muted)}
-
-/* ============ STACK ============ */
-.stack-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
-.stack-col{padding:26px 24px 30px;border-left:1px solid var(--rule)}
-.stack-col:first-child{border-left:0;padding-left:0}
-.stack-col h3{font-size:1rem;font-weight:500;margin-bottom:18px}
-.stack-col li{font-family:var(--mono);font-size:.78rem;color:var(--ink-soft);padding:7px 0;border-bottom:1px solid var(--rule);letter-spacing:-.005em}
-.stack-col li:last-child{border-bottom:0}
-
-/* ============ ABOUT ============ */
-.about-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px)}
-.about h2{font-size:var(--fs-h2);max-width:17ch}
-.about .lead{margin-top:24px}
-.facts{border-top:1px solid var(--ink)}
-.fact{padding:18px 0;border-bottom:1px solid var(--rule)}
-.fact .mono{display:block;margin-bottom:7px}
-.fact p{font-size:.95rem;color:var(--ink-soft);line-height:1.5}
-.fact p span{display:block;color:var(--muted);font-size:var(--fs-sm)}
-
-/* ============ ACHIEVEMENTS ============ */
-.awards{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--rule)}
-.award{padding:26px 26px 26px 0;border-left:1px solid var(--rule);padding-left:26px;display:flex;gap:18px;align-items:baseline}
-.award:first-child{border-left:0;padding-left:0}
-.award h3{font-size:1.05rem;font-weight:500}
-.award p{margin-top:6px;font-size:var(--fs-sm);color:var(--muted)}
-
-/* ============ CONTACT ============ */
-.contact{border-top:1px solid var(--ink)}
-.contact h2{font-size:clamp(2.1rem,4.6vw,3.35rem);letter-spacing:-.04em;max-width:16ch}
-.contact .lead{margin-top:22px}
-.contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
-.contact-list{margin-top:44px;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(3,1fr)}
-.contact-list div{padding:18px 20px 0 20px;border-left:1px solid var(--rule)}
-.contact-list div:first-child{padding-left:0;border-left:0}
-.contact-list .mono{display:block;margin-bottom:6px}
-.contact-list a,.contact-list p{font-size:.92rem;color:var(--ink-soft);word-break:break-word}
-.contact-list a:hover{color:var(--accent)}
-
-/* ============ FOOTER ============ */
-footer{border-top:1px solid var(--rule);padding-block:34px 40px}
-.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
-.foot b{font-weight:500;letter-spacing:-.02em}
-.foot p{font-size:var(--fs-sm);color:var(--muted);margin-top:4px}
-.foot-links{display:flex;gap:22px;font-size:var(--fs-sm)}
-.foot-links a{color:var(--muted)}
-.foot-links a:hover{color:var(--ink)}
-
-/* ============ CASE STUDY OVERLAY ============ */
-.case{position:fixed;inset:0;z-index:120;display:block}
-.case[hidden]{display:none}
-.case-scrim{position:absolute;inset:0;background:rgba(21,22,26,.32);opacity:0;transition:opacity .3s var(--ease)}
-.case.is-open .case-scrim{opacity:1}
-.case-sheet{
-  position:absolute;top:0;right:0;bottom:0;width:min(980px,100%);
-  background:var(--paper);border-left:1px solid var(--rule);
-  overflow-y:auto;overscroll-behavior:contain;
-  transform:translateX(24px);opacity:0;transition:transform .36s var(--ease),opacity .3s var(--ease);
-}
-.case.is-open .case-sheet{transform:none;opacity:1}
-.case-top{position:sticky;top:0;background:rgba(251,250,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px clamp(20px,3.4vw,44px);z-index:2}
-.case-close{display:inline-flex;align-items:center;gap:9px;font-size:var(--fs-sm);border:1px solid var(--rule-strong);height:36px;padding:0 14px;transition:border-color .2s,background .2s}
-.case-close:hover{border-color:var(--ink);background:var(--paper-2)}
-.case-body{padding:clamp(30px,4.4vw,58px) clamp(20px,3.4vw,44px) clamp(48px,6vw,80px)}
-.case-body h3{font-size:clamp(1.7rem,3.4vw,2.4rem);letter-spacing:-.035em;max-width:20ch}
-.case-body .lead{margin-top:20px}
-.case-sec{margin-top:clamp(32px,4vw,52px);padding-top:26px;border-top:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,160px) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
-.case-sec>.mono{padding-top:3px}
-.case-sec p+p{margin-top:12px}
-.case-sec p{color:var(--ink-soft);max-width:68ch;line-height:1.65}
-.case-list{display:grid;gap:10px}
-.case-list li{display:grid;grid-template-columns:16px 1fr;gap:10px;color:var(--ink-soft);font-size:.95rem;line-height:1.55;max-width:68ch}
-.case-list li::before{content:"";width:5px;height:5px;background:var(--accent);margin-top:9px}
-.arch{border:1px solid var(--rule);padding:clamp(16px,2.4vw,24px);background:var(--paper-2)}
-.arch-row{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
-.arch-box{flex:1 1 150px;border:1px solid var(--rule-strong);background:var(--paper);padding:12px 14px}
-.arch-box b{display:block;font-size:.88rem;font-weight:500;letter-spacing:-.015em}
-.arch-box span{font-family:var(--mono);font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);display:block;margin-top:5px}
-.arch-flow{display:flex;align-items:center;justify-content:center;padding:9px 0;color:var(--rule-strong);font-family:var(--mono);font-size:.75rem}
-.note{margin-top:22px;padding:14px 16px;border:1px dashed var(--rule-strong);font-size:var(--fs-sm);color:var(--muted);max-width:68ch}
-.impact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule)}
-.impact-grid div{background:var(--paper);padding:18px 20px}
-.impact-grid b{display:block;font-family:var(--mono);font-size:1.55rem;font-weight:500;letter-spacing:-.03em;color:var(--ink)}
-.impact-grid span{font-size:var(--fs-sm);color:var(--muted);display:block;margin-top:6px;line-height:1.45}
-body.locked{overflow:hidden}
-
-/* ============ REVEAL ============ */
-.rv{opacity:0;transform:translateY(14px);transition:opacity .62s var(--ease),transform .62s var(--ease)}
-.rv.in{opacity:1;transform:none}
-
-/* ============ RESPONSIVE ============ */
-@media (max-width:1020px){
-  .hero-grid{grid-template-columns:1fr;align-items:start}
-  .about-grid{grid-template-columns:1fr}
-  .stack-grid{grid-template-columns:repeat(2,1fr)}
-  .stack-col:nth-child(3){padding-left:0;border-left:0}
-  .stack-col:nth-child(-n+2){border-bottom:1px solid var(--rule)}
-  .contact-list{grid-template-columns:1fr 1fr}
-  .contact-list div:nth-child(3){padding-left:0;border-left:0;padding-top:18px;border-top:1px solid var(--rule);margin-top:18px;grid-column:1/-1}
-}
-@media (max-width:860px){
-  .nav-links,.nav-right .nav-cta{display:none}
-  .burger{display:inline-flex}
-  .nav.menu-open .mobile-menu{display:block}
-  .strip-in{grid-template-columns:1fr 1fr}
-  .strip-item{padding:20px 0 20px 20px}
-  .strip-item:nth-child(3),.strip-item:nth-child(4){border-top:1px solid var(--rule)}
-  .strip-item:nth-child(3){padding-left:0;border-left:0}
-  .metrics{grid-template-columns:1fr}
-  .metric{border-left:0;padding-left:0;border-top:1px solid var(--rule)}
-  .metric:first-child{border-top:0;padding-top:6px}
-  .metric b{font-size:clamp(3rem,17vw,4.2rem)}
-  .project-grid{grid-template-columns:1fr;gap:22px}
-  .project-meta{flex-direction:row;flex-wrap:wrap;gap:14px 28px;align-items:baseline}
-  .job{grid-template-columns:1fr;gap:14px}
-  .job summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;padding:11px 0;border-top:1px solid var(--rule);font-size:var(--fs-sm);color:var(--muted);list-style:none}
-  .job summary::-webkit-details-marker{display:none}
-  .job summary .sign{font-family:var(--mono);font-size:1rem;transition:transform .25s var(--ease)}
-  .job details[open] summary .sign{transform:rotate(45deg)}
-  .job details>div{padding-top:12px}
-  .awards{grid-template-columns:1fr}
-  .award{border-left:0;padding-left:0;border-top:1px solid var(--rule)}
-  .award:first-child{border-top:0}
-  .kpis{grid-template-columns:1fr 1fr}
-  .kpi:nth-child(3){border-left:0}
-  .kpi:nth-child(-n+2){border-bottom:1px solid var(--rule)}
-  .case-sec{grid-template-columns:1fr;gap:14px}
-  .case-sheet{width:100%;border-left:0}
-  .queue-row{grid-template-columns:minmax(0,1fr) 64px;gap:10px}
-  .queue-row .hide-sm{display:none}
-}
-@media (max-width:620px){
-  .split{grid-template-columns:1fr}
-  .split>*+*{border-left:0;border-top:1px solid var(--rule)}
-  .table .hide-xs{display:none}
-  .impact-grid{grid-template-columns:1fr}
-  .contact-list{grid-template-columns:1fr}
-  .contact-list div{padding-left:0;border-left:0;border-top:1px solid var(--rule);padding-top:16px;margin-top:0}
-  .contact-list div:first-child{border-top:0;padding-top:18px}
-  .contact-list div:nth-child(3){margin-top:0}
-  .hero-actions .btn,.contact-actions .btn{flex:1 1 100%}
-}
-@media (max-width:480px){
-  .stack-grid{grid-template-columns:1fr}
-  .stack-col{padding-left:0;border-left:0;border-top:1px solid var(--rule);padding-top:22px}
-  .stack-col:first-child{border-top:0}
-  .stack-col:nth-child(-n+2){border-bottom:0}
-  .strip-in{grid-template-columns:1fr}
-  .strip-item{padding:16px 0;border-left:0;border-top:1px solid var(--rule)}
-  .strip-item:first-child{border-top:0}
-  .strip-item:nth-child(3){border-top:1px solid var(--rule)}
-}
-
-@media (prefers-reduced-motion:reduce){
-  html:focus-within{scroll-behavior:auto}
-  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
-  .rv{opacity:1;transform:none}
-}
-
-@media print{
-  .nav,.case,.preview,.hero-actions,.contact-actions{display:none !important}
-  body{background:#fff}
-  .section{padding-block:24px;break-inside:avoid}
-}
-
-/* ============ POLISH LAYER (overrides above) ============ */
-:root{--r:12px;--r-sm:8px;--shadow:0 1px 2px rgba(21,22,26,.04),0 8px 24px -12px rgba(21,22,26,.14);--shadow-lg:0 2px 4px rgba(21,22,26,.05),0 18px 40px -18px rgba(31,71,184,.28)}
-h1,h2,h3{font-weight:600}
-.hero h1,.section-head h2,.about h2,.contact h2{font-weight:650}
-.grad{background:linear-gradient(100deg,var(--accent) 0%,#5B3FD1 55%,#0E8A9A 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-
-/* brand monogram */
-.brand{align-items:center}
-.brand .mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--accent),#5B3FD1);color:#fff;font-size:.78rem;font-weight:600;letter-spacing:.02em;flex:none}
-
-/* buttons */
-.btn{border-radius:var(--r-sm)}
-.btn-solid{box-shadow:0 6px 18px -8px rgba(21,22,26,.5)}
-.btn-solid:hover{transform:translateY(-1px);box-shadow:0 10px 24px -10px rgba(31,71,184,.7)}
-.nav-cta{border-radius:var(--r-sm);background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.nav-cta:hover{background:var(--accent);border-color:var(--accent);color:#fff}
-
-/* hero atmosphere */
-.hero{position:relative;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:-40px 0 0;z-index:-1;pointer-events:none;
-  background:radial-gradient(ellipse 30% 50% at 70% 50%,rgba(31,71,184,.11),transparent),radial-gradient(ellipse 25% 35% at 20% 65%,rgba(14,138,154,.07),transparent)}
-.diagram{border-radius:var(--r);box-shadow:var(--shadow-lg);overflow:hidden}
-.node{border-radius:var(--r-sm)}
-
-/* stat strip */
-.strip-item b{color:var(--accent)}
-
-/* panels & project cards */
-.panel{border-radius:var(--r);box-shadow:var(--shadow);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
-.preview:hover .panel{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
-.project-idx{color:var(--accent)}
-.highlight{background:var(--accent-wash);border-radius:0 var(--r-sm) var(--r-sm) 0;padding:16px 20px}
-.chip{border-radius:999px;background:var(--paper)}
-.ticket{border-radius:6px}
-.bar-track,.bar-fill{border-radius:999px}
-
-/* dark impact band */
-.band-dark{background:var(--ink);color:#F1F0EC;border-top:0}
-.band-dark .mono{color:#8E9096}
-.band-dark .section-head .kicker::after{background:rgba(255,255,255,.14)}
-.band-dark .metrics{border-top-color:rgba(255,255,255,.3)}
-.band-dark .metric{border-color:rgba(255,255,255,.12)}
-.band-dark .metric b{color:#fff;background:linear-gradient(100deg,#8FA8FF,#B9A6FF 60%,#6FD6E0);-webkit-background-clip:text;background-clip:text;color:transparent}
-.band-dark .metric p{color:#A4A6AC}
-
-/* experience & stack */
-.job.now{background:linear-gradient(90deg,var(--accent-wash),transparent 70%);border-radius:var(--r);padding-inline:clamp(14px,2vw,24px);margin-inline:calc(-1 * clamp(14px,2vw,24px))}
-.stack-col h3{color:var(--accent)}
-
-/* awards & contact */
-.award{transition:background .25s var(--ease)}
-.award .mono{color:var(--accent)}
-.contact{background:linear-gradient(180deg,var(--paper),var(--paper-2))}
-
-@media (max-width:860px){
-  .job.now{margin-inline:0;padding-inline:14px}
-}
-@media (max-width:480px){
-  .brand small{display:none}
-}
-
-/* ============ GLASS LAYER (overrides above) ============ */
-:root{
-  --glass:rgba(255,255,255,.52);
-  --glass-strong:rgba(255,255,255,.72);
-  --glass-line:rgba(255,255,255,.8);
-  --glass-edge:rgba(21,22,26,.07);
-  --blur:blur(18px) saturate(170%);
-  --glass-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 1px 2px rgba(20,30,70,.04),0 14px 36px -18px rgba(20,30,90,.22);
-  --r-lg:22px;
-}
-body{background:#EEF1F8}
-/* colour mesh behind the glass */
-body::before{content:"";position:fixed;inset:-10vmax;z-index:-2;pointer-events:none;
-  background:
-    radial-gradient(38vmax 32vmax at 12% 8%,rgba(31,71,184,.28),transparent 70%),
-    radial-gradient(34vmax 30vmax at 92% 18%,rgba(124,92,255,.24),transparent 70%),
-    radial-gradient(36vmax 30vmax at 78% 82%,rgba(14,165,185,.20),transparent 70%),
-    radial-gradient(30vmax 26vmax at 8% 78%,rgba(236,120,170,.14),transparent 70%);
-  filter:blur(10px);animation:drift 26s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translate3d(-3vmax,2vmax,0) scale(1.06)}}
-.hero::before{display:none}
-
-/* shared glass surface */
-.diagram,.panel,#work .project,#experience .job,#stack .stack-col,#about .facts,#recognition .award,.strip-in>.strip-item,#contact .contact-card,.hero-pill,.mobile-menu>.wrap,.nav-in{
-  background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
-  border:1px solid var(--glass-line);box-shadow:var(--glass-shadow)}
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
-  :root{--glass:rgba(255,255,255,.9)}
-}
-
-/* ---- header: floating glass bar ---- */
-.nav,.nav.is-stuck{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;padding-top:14px}
-.nav-in{width:calc(100% - 2 * var(--gut));max-width:calc(var(--maxw) - 2 * var(--gut));padding-inline:14px 10px;height:64px;border-radius:18px}
-.nav.is-stuck .nav-in{height:58px;background:var(--glass-strong)}
-.nav-links{gap:4px}
-.nav-links a{padding:8px 14px;border-radius:10px;transition:background .2s var(--ease),color .2s var(--ease)}
-.nav-links a::after{display:none}
-.nav-links a:hover{background:rgba(255,255,255,.7)}
-.nav-links a.is-active{background:var(--ink);color:#fff}
-.nav-right{gap:10px}
-.nav-icon{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:10px;color:var(--ink-soft);border:1px solid var(--glass-edge);background:rgba(255,255,255,.5);transition:all .2s var(--ease)}
-.nav-icon:hover{color:#fff;background:#0A66C2;border-color:#0A66C2}
-.nav-ghost{display:inline-flex;align-items:center;height:38px;padding:0 14px;border-radius:10px;font-size:var(--fs-sm);border:1px solid var(--glass-edge);background:rgba(255,255,255,.5);transition:all .2s var(--ease)}
-.nav-ghost:hover{background:#fff;border-color:var(--rule-strong)}
-.nav-cta{height:38px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#5B3FD1);border:0;color:#fff;box-shadow:0 8px 20px -10px rgba(91,63,209,.8)}
-.nav-cta:hover{background:linear-gradient(135deg,#183A9A,#4A30B8);color:#fff}
-.mobile-menu{background:transparent;border:0}
-.mobile-menu>.wrap{width:calc(100% - 2 * var(--gut));margin:10px auto 0;border-radius:18px;padding-inline:20px}
-.mobile-menu a{border-bottom-color:rgba(21,22,26,.08)}
-
-/* ---- hero ---- */
-.hero-pill{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border-radius:999px;font-size:var(--fs-sm);color:var(--ink-soft);font-weight:500}
-.hero-pill .sep{color:var(--faint)}
-.pulse{width:8px;height:8px;border-radius:50%;background:#22A06B;box-shadow:0 0 0 0 rgba(34,160,107,.5);animation:pulse 2.4s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(34,160,107,0)}100%{box-shadow:0 0 0 0 rgba(34,160,107,0)}}
-.hero-stack{border-top:0;padding-top:0;gap:8px}
-.hero-stack .tag{padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.55);border:1px solid var(--glass-line);color:var(--ink-soft)}
-.hero-stack .tag+.tag::before{display:none}
-.diagram{border-radius:var(--r-lg);background:linear-gradient(90deg,rgba(21,22,26,.05) 1px,transparent 1px) 0 0/calc(100%/6) 100%,var(--glass)}
-.node{background:rgba(255,255,255,.75);border-color:rgba(21,22,26,.08)}
-.node.is-key{background:#fff}
-.btn-line{background:rgba(255,255,255,.55);border-color:var(--glass-line);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
-.btn-line:hover{background:#fff;border-color:var(--rule-strong)}
-.btn-solid{background:linear-gradient(135deg,var(--ink),#2A2F45);border-color:transparent}
-
-/* ---- sections become floating cards ---- */
-.section,.contact{border-top:0}
-.strip{border:0;padding-block:8px 0}
-.strip-in{gap:14px}
-.strip-in>.strip-item{padding:22px;border-radius:18px}
-.strip-in>.strip-item b{font-size:clamp(1.7rem,3vw,2.3rem);background:linear-gradient(100deg,var(--accent),#5B3FD1);-webkit-background-clip:text;background-clip:text;color:transparent}
-
-#work .project{border-radius:26px;padding:clamp(22px,3.6vw,44px);margin-bottom:clamp(18px,2.4vw,28px);border-top:1px solid var(--glass-line)}
-#work .project-meta{border-top-color:var(--accent)}
-.panel{background:rgba(255,255,255,.62);border-radius:16px}
-.panel-bar{background:rgba(255,255,255,.55)}
-.highlight{background:rgba(31,71,184,.08)}
-
-#impact{background:transparent;padding-block:clamp(20px,3vw,40px)}
-#impact>.wrap{width:calc(100% - 2 * var(--gut));max-width:calc(var(--maxw) - 2 * var(--gut));padding:clamp(28px,5vw,64px);border-radius:28px;
-  background:radial-gradient(60% 80% at 100% 0%,rgba(124,92,255,.35),transparent 60%),radial-gradient(50% 70% at 0% 100%,rgba(31,71,184,.35),transparent 60%),rgba(16,18,30,.92);
-  border:1px solid rgba(255,255,255,.08);box-shadow:0 30px 60px -30px rgba(16,18,30,.6)}
-
-#experience .tl{border-top:0;display:grid;gap:16px}
-#experience .job{border-radius:var(--r-lg);padding:clamp(20px,3vw,36px);margin:0;border-bottom:1px solid var(--glass-line)}
-#experience .job.now{background:linear-gradient(120deg,rgba(31,71,184,.10),transparent 60%),var(--glass)}
-.chip{background:rgba(255,255,255,.65);border-color:rgba(21,22,26,.08)}
-
-#stack .stack-grid{border-top:0;gap:16px}
-#stack .stack-col{border-radius:var(--r-lg);padding:24px}
-#stack .stack-col li{border-bottom-color:rgba(21,22,26,.07)}
-
-#about .facts{border-radius:var(--r-lg);padding:6px 24px}
-#about .fact:last-child{border-bottom:0}
-
-#recognition .awards{border-top:0;gap:16px}
-#recognition .award{border-radius:var(--r-lg);padding:26px}
-#recognition .award:hover{background:var(--glass-strong)}
-
-.contact{background:transparent}
-#contact .contact-card{border-radius:28px;padding:clamp(26px,5vw,60px);
-  background:radial-gradient(50% 80% at 100% 0%,rgba(124,92,255,.14),transparent 60%),radial-gradient(40% 70% at 0% 100%,rgba(14,165,185,.12),transparent 60%),var(--glass)}
-.contact-list{border-top-color:rgba(21,22,26,.08)}
-.contact-list div{border-color:rgba(21,22,26,.08)}
-footer{border-top:0}
-
-@media (max-width:1020px){
-  .nav-ghost{display:none}
-}
-@media (max-width:860px){
-  .nav-icon{display:none}
-  .nav-in{padding-inline:12px 8px;height:58px}
-  .strip-in{grid-template-columns:1fr 1fr}
-  #work .project-meta{border-top:1px solid var(--accent)}
-}
-@media (max-width:480px){
-  .strip-in{gap:10px}
-  .strip-in>.strip-item{padding:16px}
-  #stack .stack-col{padding:20px}
-  .hero-pill{font-size:.8rem}
-  .hero-pill .pill-loc{display:none}
-}
-@media (prefers-reduced-motion:reduce){
-  body::before,.pulse{animation:none}
-}
-
-/* ============ MOTION & PERFORMANCE LAYER (overrides above) ============ */
-/* perf: no filter on the animated background; backdrop blur only on small/fixed surfaces */
-body::before{filter:none;will-change:transform;animation:drift 32s ease-in-out infinite alternate}
-#work .project,#experience .job,#stack .stack-col,#about .facts,#recognition .award,.strip-in>.strip-item,#contact .contact-card,.panel,.btn-line{
-  -webkit-backdrop-filter:none;backdrop-filter:none}
-:root{--glass:rgba(255,255,255,.6)}
-
-html{scroll-behavior:smooth;scroll-padding-top:96px}
-html.lenis,html.lenis body{height:auto}
-.lenis.lenis-smooth{scroll-behavior:auto!important}
-.lenis.lenis-stopped{overflow:hidden}
-
-/* page load */
-body{animation:pageIn .7s var(--ease) both}
-@keyframes pageIn{from{opacity:0}to{opacity:1}}
-@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
-.nav-in{animation:rise .8s var(--ease) both}
-.hero-pill{animation:rise .8s var(--ease) .1s both}
-.hero h1{animation:rise .9s var(--ease) .2s both}
-.hero .lead{animation:rise .9s var(--ease) .35s both}
-.hero-stack{animation:rise .9s var(--ease) .45s both}
-.hero-actions{animation:rise .9s var(--ease) .55s both}
-.hero .diagram{animation:rise 1s var(--ease) .4s both}
-.diagram .node{animation:pop .6s var(--ease) both}
-.diagram .node:nth-of-type(1){animation-delay:.7s}
-.diagram .node:nth-of-type(2){animation-delay:.85s}
-.diagram .node:nth-of-type(3){animation-delay:1s}
-.diagram .node:nth-of-type(4){animation-delay:1.15s}
-.diagram .node.is-key{animation:pop .6s var(--ease) .85s both,keyGlow 3s ease-in-out 2s infinite}
-@keyframes keyGlow{50%{box-shadow:inset 2px 0 0 var(--accent),0 0 0 6px rgba(31,71,184,.10)}}
-
-/* scroll reveal: richer + staggered */
-.rv{opacity:0;transform:translateY(34px);transition:opacity .8s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0ms)}
-.rv.rv-left{transform:translateX(-40px)}
-.rv.rv-right{transform:translateX(40px)}
-.rv.rv-scale{transform:translateY(24px) scale(.96)}
-.rv.in{opacity:1;transform:none}
-
-/* scroll progress */
-.progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:150;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),#7C5CFF,#0EA5B9);pointer-events:none}
-
-/* nav hides on scroll down, returns on scroll up */
-.nav{transition:transform .45s var(--ease)}
-.nav.nav-hide{transform:translateY(-110%)}
-
-/* hover depth + cursor spotlight on cards */
-.strip-in>.strip-item,#stack .stack-col,#recognition .award,#experience .job,#work .project{position:relative;transition:transform .45s var(--ease),box-shadow .45s var(--ease),background-color .3s}
-.strip-in>.strip-item,#stack .stack-col,#recognition .award,#work .project{overflow:hidden}
-.strip-in>.strip-item:hover,#stack .stack-col:hover,#recognition .award:hover{transform:translateY(-6px);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 24px 48px -22px rgba(31,71,184,.35)}
-#experience .job:hover,#work .project:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 28px 60px -30px rgba(31,71,184,.35)}
-.spot::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;
-  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(124,92,255,.11),transparent 60%)}
-.spot:hover::after{opacity:1}
-.btn-solid:hover,.nav-cta:hover{transform:translateY(-2px)}
-
-/* tech marquee */
-.marquee{overflow:hidden;padding-block:6px 26px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.marquee-track{display:flex;gap:12px;width:max-content;animation:marquee 38s linear infinite}
-.marquee:hover .marquee-track{animation-play-state:paused}
-.marquee span{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.62);border:1px solid var(--glass-line);font-size:var(--fs-sm);font-weight:500;color:var(--ink-soft);white-space:nowrap;box-shadow:0 6px 16px -12px rgba(20,30,90,.3)}
-.marquee span::before{content:"";width:6px;height:6px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#7C5CFF)}
-@keyframes marquee{to{transform:translateX(-50%)}}
-
-/* experience timeline */
-#experience .tl{position:relative;padding-left:34px}
-#experience .tl::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;border-radius:2px;background:linear-gradient(180deg,var(--accent),#7C5CFF 50%,rgba(124,92,255,.1))}
-#experience .job::before{content:"";position:absolute;left:-31px;top:34px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--accent);box-shadow:0 0 0 5px rgba(31,71,184,.12)}
-#experience .job.now::before{background:var(--accent);animation:pulseDot 2.4s infinite}
-@keyframes pulseDot{70%{box-shadow:0 0 0 10px rgba(31,71,184,0)}}
-.job-points.clamp li:nth-child(n+4){display:none}
-.more-btn{margin-top:14px;display:inline-flex;align-items:center;gap:8px;font-size:var(--fs-sm);font-weight:500;color:var(--accent);padding:6px 12px;border-radius:999px;background:rgba(31,71,184,.08);transition:background .2s}
-.more-btn:hover{background:rgba(31,71,184,.15)}
-
-/* back to top */
-.to-top{position:fixed;right:clamp(16px,3vw,32px);bottom:clamp(16px,3vw,32px);z-index:95;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;
-  background:rgba(255,255,255,.72);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--glass-line);box-shadow:var(--glass-shadow);
-  color:var(--ink);opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;transition:opacity .35s var(--ease),transform .35s var(--ease),background .2s}
-.to-top.show{opacity:1;transform:none;pointer-events:auto}
-.to-top:hover{background:var(--ink);color:#fff}
-
-@media (max-width:860px){
-  #experience .tl{padding-left:24px}
-  #experience .tl::before{left:5px}
-  #experience .job::before{left:-25px;top:28px;width:12px;height:12px}
-  .rv.rv-left,.rv.rv-right{transform:translateY(30px)}
-}
-@media (hover:none){.spot::after{display:none}}
-@media (prefers-reduced-motion:reduce){
-  body,.nav-in,.hero-pill,.hero h1,.hero .lead,.hero-stack,.hero-actions,.hero .diagram,.diagram .node,.marquee-track,#experience .job.now::before{animation:none!important}
-  .rv,.rv.rv-left,.rv.rv-right,.rv.rv-scale{opacity:1;transform:none}
-  .progress{display:none}
-}
-</style>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<div class="progress" id="progress" aria-hidden="true"></div>
-<button class="to-top" id="to-top" aria-label="Back to top"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-
-<!-- ============== NAV ============== -->
-<header class="nav" id="nav">
-  <div class="wrap nav-in">
-    <a href="#top" class="brand" aria-label="Muhammad Moiz, home">
-      <span class="mark" aria-hidden="true">MM</span>
-      Muhammad Moiz
-      <small>Karachi</small>
-    </a>
-    <nav class="nav-right" aria-label="Primary">
-      <div class="nav-links">
-        <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#stack">Stack</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <a class="nav-icon" href="https://www.linkedin.com/in/muhammad-moiz-a4a378258" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm7 0h3.8v1.6h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V21h-4V9.75Z"/></svg></a>
-      <a class="nav-ghost" href="Muhammad_Moiz_CV.pdf" download>Résumé</a>
-      <a class="nav-cta" href="#contact">Let's talk <span aria-hidden="true">→</span></a>
-      <button class="burger" id="burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span></button>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="symbols">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M8 7V4q0-1 1-1h6q1 0 1 1v3M4 7h16q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 2-2M2 11q10 5 20 0M12 13v2"/></symbol>
+  <symbol id="i-stack" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 10-13h-8z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-9m-6 0h6v6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0zM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4.5h16q2 0 2 2v11q0 2-2 2H4q-2 0-2-2v-11q0-2 2-2M3 6l9 7 9-7"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2ZM7.5 10.5V17m0-10v.2m4 9.8v-6.5m0 3a2.8 2.8 0 0 1 5.6 0V17"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></symbol>
+  <symbol id="i-database" viewBox="0 0 24 24"><path d="M4 6a8 3.5 0 1 0 16 0A8 3.5 0 1 0 4 6M4 6v12a8 3.5 0 1 0 16 0V6M4 12a8 3.5 0 1 0 16 0"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 5 7 7-7 7m9-1h7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6ZM8 12l3 3 5-6"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7 12 2l9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
+  <symbol id="i-shop" viewBox="0 0 24 24"><path d="M3 10l2-7h14l2 7a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0ZM5 13v8h14v-8M10 21v-5h4v5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><path d="M19 9A7 7 0 1 1 5 9a7 7 0 1 1 14 0M8 15 6 22l6-3 6 3-2-7"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9 12 4l10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></symbol>
+</svg>
+<header class="wrap">
+  <div class="bar glass">
+    <a href="#top" class="logo" aria-label="Muhammad Moiz, home"><img src="assets/mark.svg" width="57" height="36" alt=""></a>
+    <button id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <nav id="nav" aria-label="Primary">
+      <a href="#top" aria-current="location">Home</a>
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#stack">Skills</a>
+      <a href="#about">About</a>
     </nav>
-  </div>
-  <div class="mobile-menu" id="mobile-menu">
-    <div class="wrap" style="padding-block:8px 28px">
-      <a href="#work"><span class="mono">01</span> Work</a>
-      <a href="#impact"><span class="mono">02</span> Impact</a>
-      <a href="#experience"><span class="mono">03</span> Experience</a>
-      <a href="#stack"><span class="mono">04</span> Stack</a>
-      <a href="#about"><span class="mono">05</span> About</a>
-      <a href="#contact"><span class="mono">06</span> Contact</a>
-      <a class="btn btn-solid" href="Muhammad_Moiz_CV.pdf" download>Download résumé</a>
-    </div>
+    <a class="talk" href="#contact">Let’s talk <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
   </div>
 </header>
-
 <main id="main">
-<span id="top"></span>
+  <section class="hero wrap" aria-labelledby="name">
+    <div class="intro">
+      <p class="status"><span></span>Currently at Ciphertronix</p>
+      <h1 id="name">Muhammad Moiz<span>.</span></h1>
+      <p class="role gradient">.NET Full-Stack Developer</p>
+      <p class="bio">I build fast, reliable web applications with C#, Angular and SQL Server, from retail ERPs to fraud detection systems.</p>
+      <div class="actions">
+        <a href="#work" class="btn primary">View projects <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+        <a href="Muhammad_Moiz_CV.pdf" download class="btn glass"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download CV</a>
+      </div>
+      <div class="social"><a href="https://www.linkedin.com/in/muhammad-moiz-a4a378258" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a><a href="mailto:muhammadmoiz.net@gmail.com" aria-label="Email Muhammad Moiz"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a><span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Karachi, Pakistan</span></div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <img src="assets/loop.webp" width="1254" height="1254" alt="" fetchpriority="high">
+      <span class="float code"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span>
+      <span class="float data"><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg></span>
+      <span class="float terminal"><svg class="icon" aria-hidden="true"><use href="#i-terminal"/></svg></span>
+    </div>
+  </section>
+  <section id="impact" class="wrap glass metrics" aria-label="Career highlights">
+    <div><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg></span><div><strong>2+</strong>Years of experience</div></div>
+    <div><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-stack"/></svg></span><div><strong>10+</strong>Production modules</div></div>
+    <div><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg></span><div><strong>40%</strong>Faster response times</div></div>
+    <div><span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span><div><strong>~30%</strong>Faster order processing</div></div>
+  </section>
 
-<!-- ============== HERO ============== -->
-<section class="wrap hero">
-  <div class="hero-grid">
+  <section class="wrap section" id="work">
+    <div class="heading">
+      <div><p class="label">Portfolio</p><h2>Selected projects<span>.</span></h2></div>
+      <div class="filters" role="group" aria-label="Filter projects" hidden>
+        <button aria-pressed="true" data-filter="all">All</button>
+        <button aria-pressed="false" data-filter="enterprise">Enterprise</button>
+        <button aria-pressed="false" data-filter="retail">Retail</button>
+        <button aria-pressed="false" data-filter="media">Media</button>
+      </div>
+    </div>
+    <div class="projects">
+      <article class="project glass featured" data-category="enterprise retail" id="merchora">
+        <div class="preview"><img src="assets/merchora.webp" width="1440" height="900" loading="lazy" alt="Merchora dashboard with branch totals, sales trends and inventory alerts"></div>
+        <div class="description">
+          <p class="category">Featured project &nbsp; / &nbsp; Retail ERP</p>
+          <h3>Merchora ERP</h3>
+          <p>A multi-branch platform that connects checkout, inventory and purchasing with accounting and project costs.</p>
+          <ul class="tags"><li>Angular</li><li>.NET 10</li><li>EF Core</li><li>SQL Server</li></ul>
+          <button class="open" aria-haspopup="dialog">View case study <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+        <template>
+          <p>Branch teams need to know what they can sell, which warehouse holds the stock and how each sale affects the books. Merchora keeps that branch context across the entire workflow.</p>
+          <h3>From the till to the ledger</h3>
+          <ul>
+            <li>Cashiers open a shift, scan items, check tax and accept payment. Returns and exchanges link back to the original sale.</li>
+            <li>Stock teams transfer items between warehouses and reconcile stock counts. Buyers track purchase orders, goods receipts and supplier bills.</li>
+            <li>Accountants match receipts against invoices, post vouchers and check customer balances, VAT and financial reports.</li>
+          </ul>
+          <h3>Project costing</h3>
+          <p>Project managers review bills of quantities, approve timesheets and track materials issued to each site. In the guide’s Pine House example, eight hours of labour at 25 plus 40 in materials reconcile to an actual cost of 240.</p>
+          <h3>Inside Merchora</h3>
+          <p class="caption">Screens from the user guide with sample data. Select a view or open the image at full size.</p>
+          <div class="gallery">
+            <div role="group" aria-label="Merchora screenshots">
+              <button aria-pressed="true" data-image="merchora">Dashboard</button>
+              <button aria-pressed="false" data-image="register">Checkout</button>
+              <button aria-pressed="false" data-image="costs">Project costs</button>
+            </div>
+            <a href="assets/merchora.webp" target="_blank" rel="noopener"><img src="assets/merchora.webp" width="1440" height="900" alt="Merchora dashboard, open full size"></a>
+          </div>
+          <h3>Technology</h3>
+          <p>Angular screens call a .NET 10 Web API. Entity Framework Core handles SQL Server data, with role permissions and branch selection controlling which records staff can access.</p>
+        </template>
+      </article>
+      <article class="project glass" id="p1" data-category="enterprise">
+        <div class="preview" aria-hidden="true"><div class="mock"><strong>Source monitoring</strong><svg viewBox="0 0 260 58"><path d="M0 49 18 42 32 46 54 22 66 32 84 28 100 36 116 16 139 28 162 12 175 20 201 15 222 30 245 7 260 10V58H0Z"/></svg><small>● &nbsp; All sources healthy</small></div><span><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span></div>
+        <div class="description">
+          <p class="category">Enterprise software</p>
+          <h3>Fraud Risk Management</h3>
+          <p>I build tools that help analysts spot missing transactions, investigate changes in data and configure fraud rules.</p>
+          <ul class="tags"><li>ASP.NET Core</li><li>Angular</li><li>SQL Server</li></ul>
+          <button class="open" aria-haspopup="dialog">View case study <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+        <template>
+          <p>At Ciphertronix, I work across the Angular investigation interface, C# services and SQL Server data layer. A missing sequence or a duplicate batch can distort a risk score before anyone notices.</p>
+          <h3>Monitoring millions of transactions</h3>
+          <ul>
+            <li>I built data drift reports with configurable validation, filters and server-side pagination to help analysts narrow down suspect feeds.</li>
+            <li>Source monitoring checks health, freshness, volume, duplicate rates, sequence gaps and anomalies.</li>
+            <li>I redesigned the fraud rule editor to make complex conditions easier to review.</li>
+          </ul>
+          <h3>Performance and access</h3>
+          <p>Indexed queries, caching and batch processing keep validation moving through millions of daily transactions. Authenticated REST APIs serve the investigation screens.</p>
+          <p class="caption">The card illustration uses sample data.</p>
+        </template>
+      </article>
+      <article class="project glass" id="p2" data-category="retail">
+        <div class="preview" aria-hidden="true"><div class="mock"><strong>Order #2048 <em>In transit</em></strong><div class="track"><b>✓</b><b>✓</b><b>→</b><b></b></div><small>Received &nbsp; &nbsp; Prepared &nbsp; &nbsp; On the way &nbsp; &nbsp; Delivered</small></div><span><svg class="icon" aria-hidden="true"><use href="#i-shop"/></svg></span></div>
+        <div class="description">
+          <p class="category">Retail systems</p>
+          <h3>Point of Sale &amp; Delivery</h3>
+          <p>One order flow for dine-in, drive-through and kiosk sales, with delivery tracking from the kitchen to the customer.</p>
+          <ul class="tags"><li>C#</li><li>ASP.NET Core</li><li>SQL Server</li></ul>
+          <button class="open" aria-haspopup="dialog">View case study <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+        <template>
+          <p>At Out2Sol, I developed and maintained over ten POS modules for restaurants and retailers. Orders came through three different channels, each with its own timing and staff handoffs.</p>
+          <h3>Order processing</h3>
+          <p>I connected ordering, inventory and delivery through ASP.NET Core REST APIs and SQL Server stored procedures. Staff could track a delivery from order placement through dispatch. The delivery system cut order-processing time by about 30%.</p>
+          <h3>Reporting and performance</h3>
+          <p>I built daily sales, profit and loss, and sales analytics reports. Tuning queries, stored procedures and backend logic improved application response times by up to 40%.</p>
+          <ul class="tags"><li>REST APIs</li><li>Stored procedures</li><li>jQuery</li><li>Bootstrap</li></ul>
+          <p class="caption">The card illustration uses sample data.</p>
+        </template>
+      </article>
+      <article class="project glass" id="p3" data-category="retail">
+        <div class="preview" aria-hidden="true"><div class="mock"><strong>Inventory <em>Live</em></strong><div class="row">Studio headphones <small>In stock</small></div><div class="row">Wireless speaker <small>In stock</small></div></div><span><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></span></div>
+        <div class="description">
+          <p class="category">E-commerce</p>
+          <h3>Product Management</h3>
+          <p>A live product catalogue that keeps categories, stock quantities and sales reports in sync while staff edit listings.</p>
+          <ul class="tags"><li>ASP.NET Core MVC</li><li>SQL Server</li><li>jQuery</li></ul>
+          <button class="open" aria-haspopup="dialog">View case study <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+        <template>
+          <p>Retail staff at Out2Sol’s clients needed to change categories, update products and review availability while customers continued buying.</p>
+          <h3>Keeping the catalogue current</h3>
+          <p>I built the product and category management screens in ASP.NET Core MVC with jQuery and Bootstrap. Real-time inventory updates keep the catalogue and dashboards aligned as stock moves.</p>
+          <h3>Database design</h3>
+          <p>SQL Server stored procedures handle set-based queries for catalogue lists and reports. Both views use the same data layer, so staff can check inventory against sales without maintaining a separate reporting system.</p>
+          <p class="caption">The card illustration uses sample data.</p>
+        </template>
+      </article>
+      <article class="project glass" id="p4" data-category="media">
+        <div class="preview" aria-hidden="true"><div class="mock"><div class="film"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></div><div class="seek"></div><small>01:26 &nbsp; / &nbsp; 03:48</small></div><span><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></div>
+        <div class="description">
+          <p class="category">Media platform</p>
+          <h3>Video Uploading Platform</h3>
+          <p>A video library where people can upload, categorise and discuss clips, with a review workflow for moderators.</p>
+          <ul class="tags"><li>ASP.NET Core MVC</li><li>EF Core</li><li>REST APIs</li></ul>
+          <button class="open" aria-haspopup="dialog">View case study <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+        <template>
+          <p>As the sole developer, I designed the interface, APIs and SQL Server data model for a video sharing platform.</p>
+          <h3>Publishing and moderation</h3>
+          <p>Users sign in to upload and categorise videos, leave comments and like clips. A separate moderation workflow lets reviewers manage content.</p>
+          <h3>Handling a growing library</h3>
+          <p>I kept Entity Framework Core queries in a repository layer and tuned the queries for listing videos and loading engagement data. This kept data access separate from the MVC views and REST endpoints.</p>
+          <p class="caption">The card illustration uses sample data.</p>
+        </template>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap section" id="experience">
+    <div class="heading"><div><p class="label">Career</p><h2>Experience<span>.</span></h2></div></div>
+    <div class="timeline">
+      <article>
+        <div class="when"><span>May 2026 — Present</span><small>Full-time · Karachi</small></div>
+        <div class="job glass">
+          <h3>Software Developer</h3><strong>Ciphertronix</strong>
+          <p>I develop fraud monitoring and investigation tools for systems that process millions of transactions a day.</p>
+          <details>
+            <summary>Responsibilities <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p>I built data drift reports and source monitoring, redesigned the fraud rule editor and developed secure REST APIs for the Angular interface. I use indexing, caching and batch processing to keep large queries responsive.</p>
+            <ul class="tags"><li>C#</li><li>ASP.NET Core</li><li>SQL Server</li><li>Angular</li></ul>
+          </details>
+        </div>
+      </article>
+      <article>
+        <div class="when"><span>Apr 2025 — Apr 2026</span><small>Intern to full-time · Karachi</small></div>
+        <div class="job glass">
+          <h3>.NET Full-Stack Developer</h3><strong>Out2Sol</strong>
+          <p>I moved into a full-time role within two months and delivered over ten POS modules for restaurants and retailers.</p>
+          <details>
+            <summary>Responsibilities <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p>I built a delivery management system that cut order-processing time by about 30%. I also developed a live product catalogue and reporting dashboards, and improved response times by up to 40% through SQL and backend optimisation.</p>
+            <ul class="tags"><li>ASP.NET Core MVC</li><li>REST APIs</li><li>SQL Server</li><li>jQuery</li></ul>
+          </details>
+        </div>
+      </article>
+      <article>
+        <div class="when"><span>Jan 2025 — Mar 2025</span><small>Internship · Karachi</small></div>
+        <div class="job glass">
+          <h3>.NET Developer Intern</h3><strong>Awesome Technologies</strong>
+          <p>I built a Windows desktop app that connects to multiple REST APIs and a SQL Server database.</p>
+          <details>
+            <summary>Responsibilities <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p>I added error handling for failed requests, tuned stored procedures and API endpoints, and worked with senior developers to resolve production bugs between the client and database.</p>
+            <ul class="tags"><li>C#</li><li>Windows desktop</li><li>REST APIs</li><li>Stored procedures</li></ul>
+          </details>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap section" id="stack">
+    <div class="heading"><div><p class="label">Skills</p><h2>Tech stack<span>.</span></h2></div></div>
+    <div class="skills">
+      <article class="glass">
+        <svg class="blueprint" viewBox="0 0 144 112" aria-hidden="true">
+          <path d="m72 48 56 24-56 25-56-25z"/>
+          <path d="m72 30 56 24-56 25-56-25z"/>
+          <path d="m72 12 56 24-56 25-56-25z"/>
+          <path class="detail" d="m64 31-11 5 11 5m16-10 11 5-11 5m-4-13-8 16"/>
+        </svg>
+        <h3>Backend</h3>
+        <p>I build .NET APIs that connect branch sales, inventory and accounts.</p>
+        <ul class="tags"><li>C#</li><li>.NET Core</li><li>.NET Framework</li><li>ASP.NET Core MVC</li><li>EF Core</li><li>REST APIs</li><li>JWT</li></ul>
+        <button class="open" data-project="merchora" aria-haspopup="dialog">Merchora ERP <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </article>
+      <article class="glass">
+        <svg class="blueprint" viewBox="0 0 144 112" aria-hidden="true">
+          <g transform="translate(17 24) skewY(-9)">
+            <rect x="17" y="1" width="96" height="73" rx="8"/>
+            <rect y="11" width="96" height="74" rx="8"/>
+            <path class="detail" d="M0 30h96M10 21h1m7 0h1m7 0h1M11 42h22v31H11zM44 42h40M44 53h30M44 64h20"/>
+          </g>
+        </svg>
+        <h3>Frontend</h3>
+        <p>I design Angular screens for reviewing transactions and editing fraud rules.</p>
+        <ul class="tags"><li>Angular</li><li>React</li><li>JavaScript</li><li>jQuery</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li></ul>
+        <button class="open" data-project="p1" aria-haspopup="dialog">Fraud Risk Management <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </article>
+      <article class="glass">
+        <svg class="blueprint" viewBox="0 0 144 112" aria-hidden="true">
+          <path d="M28 25v60a44 15 0 0 0 88 0V25"/>
+          <ellipse cx="72" cy="25" rx="44" ry="15"/>
+          <path class="detail" d="M28 45a44 15 0 0 0 88 0M28 65a44 15 0 0 0 88 0M42 43l5 2m-5 18 5 2m-5 18 5 2"/>
+        </svg>
+        <h3>Database</h3>
+        <p>I tune SQL queries and stored procedures to speed up orders and reports.</p>
+        <ul class="tags"><li>SQL Server</li><li>MySQL</li><li>Stored procedures</li><li>Query optimisation</li><li>Indexing</li></ul>
+        <button class="open" data-project="p2" aria-haspopup="dialog">Point of Sale &amp; Delivery <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </article>
+      <article class="glass">
+        <svg class="blueprint" viewBox="0 0 144 112" aria-hidden="true">
+          <path class="detail" d="M30 57h83M31 57Q49 57 53 40T72 23h41M31 57q18 0 22 17t19 17h41"/>
+          <circle cx="25" cy="57" r="11"/><circle cx="72" cy="57" r="9"/>
+          <circle cx="116" cy="23" r="10"/><circle cx="116" cy="57" r="10"/><circle cx="116" cy="91" r="10"/>
+          <path class="detail" d="m111 23 3 3 6-6m-9 37 3 3 6-6m-9 37 3 3 6-6"/>
+        </svg>
+        <h3>Engineering</h3>
+        <p>I separate data access from application logic so I can test each part independently.</p>
+        <ul class="tags"><li>Git</li><li>GitHub</li><li>TortoiseSVN</li><li>Unit testing</li><li>API security</li><li>Agile / Scrum</li></ul>
+        <button class="open" data-project="p4" aria-haspopup="dialog">Video Uploading Platform <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap section about" id="about">
     <div>
-      <p class="hero-pill"><span class="pulse" aria-hidden="true"></span>Muhammad Moiz <span class="sep" aria-hidden="true">·</span> .NET Full-Stack Developer <span class="pill-loc"><span class="sep" aria-hidden="true">·</span> Karachi</span></p>
-      <h1>Building reliable software for <span class="grad">complex business systems.</span></h1>
-      <p class="lead">I build production-grade web applications and backend systems with .NET, SQL Server and modern frontend technologies.</p>
-      <div class="hero-stack" aria-label="Primary technologies">
-        <span class="tag">C#</span><span class="tag">ASP.NET Core</span><span class="tag">SQL Server</span><span class="tag">Angular</span><span class="tag">REST APIs</span>
+      <p class="label">About me</p>
+      <h2>Behind the code<span>.</span></h2>
+      <p>I’m Moiz, a .NET developer based in Karachi. I started with Windows desktop apps and now build web software for retail and fraud risk teams.</p>
+      <p>I enjoy tracing a slow screen all the way back to its SQL query. That same curiosity shapes how I design APIs and interfaces for people who work with them every day.</p>
+    </div>
+    <div class="profile glass">
+      <h3><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg> Education</h3>
+      <p>B.Sc. Software Engineering <small>Virtual University of Pakistan · Expected 2028</small></p>
+      <p>Advanced Diploma in Software Engineering <small>Aptech Learning · Karachi</small></p>
+      <h3 id="recognition"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg> Recognition</h3>
+      <p>Performance Excellence Award <small>Out2Sol · February 2026</small></p>
+      <p>Star of the Month <small>Out2Sol · December 2025</small></p>
+    </div>
+  </section>
+
+  <section class="wrap section" id="contact">
+    <div class="contact glass">
+      <p class="label">Contact</p>
+      <h2>Let’s <span class="gradient">talk.</span></h2>
+      <p>Have a project in mind or a role to discuss?</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:muhammadmoiz.net@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> Email me</a>
+        <a class="btn glass" href="https://www.linkedin.com/in/muhammad-moiz-a4a378258" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn</a>
       </div>
-      <div class="hero-actions">
-        <a class="btn btn-solid" href="#work">View selected work</a>
-        <a class="btn btn-line" href="Muhammad_Moiz_CV.pdf" download>Download résumé</a>
+      <div class="links">
+        <a href="mailto:muhammadmoiz.net@gmail.com">muhammadmoiz.net@gmail.com</a>
+        <a href="tel:+923121158240">+92 312 1158240</a>
+        <a href="Muhammad_Moiz_CV.pdf" download>Download CV <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
       </div>
     </div>
-
-    <div class="diagram" aria-hidden="true">
-      <div class="diagram-head">
-        <span class="mono">Request path</span>
-        <span class="mono">Typical stack</span>
-      </div>
-      <div class="node"><b>Angular / jQuery client</b><span class="tag">UI</span></div>
-      <div class="connector"></div>
-      <div class="node is-key"><b>REST API — ASP.NET Core</b><span class="tag">Auth · JWT</span></div>
-      <div class="connector"></div>
-      <div class="node"><b>Service &amp; validation layer</b><span class="tag">C#</span></div>
-      <div class="connector"></div>
-      <div class="node"><b>SQL Server</b><span class="tag">Procs · Indexes</span></div>
-      <div class="diagram-foot">
-        <span class="mono">Batch · Caching · Pagination</span>
-        <span class="mono">Millions of rows / day</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============== CREDIBILITY ============== -->
-<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>C#</span><span>.NET Core</span><span>ASP.NET Core</span><span>ASP.NET MVC</span><span>Entity Framework Core</span><span>SQL Server</span><span>Stored Procedures</span><span>REST APIs</span><span>JWT Auth</span><span>Angular</span><span>ReactJS</span><span>jQuery</span><span>Bootstrap</span><span>Git</span><span>Agile / Scrum</span><span>C#</span><span>.NET Core</span><span>ASP.NET Core</span><span>ASP.NET MVC</span><span>Entity Framework Core</span><span>SQL Server</span><span>Stored Procedures</span><span>REST APIs</span><span>JWT Auth</span><span>Angular</span><span>ReactJS</span><span>jQuery</span><span>Bootstrap</span><span>Git</span><span>Agile / Scrum</span></div></div>
-
-<section class="strip" aria-label="At a glance">
-  <div class="wrap strip-in">
-    <div class="strip-item"><b>2+</b><span>Years of professional experience</span></div>
-    <div class="strip-item"><b>10+</b><span>Production modules shipped</span></div>
-    <div class="strip-item"><b>40%</b><span>Improvement in application response times</span></div>
-    <div class="strip-item"><b>~30%</b><span>Faster order processing</span></div>
-  </div>
-</section>
-
-<!-- ============== SELECTED WORK ============== -->
-<section class="section wrap" id="work" style="border-top:0">
-  <div class="section-head rv">
-    <div class="kicker"><span class="mono">Selected work</span></div>
-    <h2>Four systems, built to stay up.</h2>
-    <p class="lead">Enterprise and retail platforms delivered in production environments. Client data and internal implementation details are withheld; previews below are conceptual representations of the interfaces involved.</p>
-  </div>
-
-  <!-- PROJECT 01 -->
-  <article class="project" id="p1">
-    <div class="project-grid">
-      <div class="project-meta rv">
-        <span class="project-idx">01</span>
-        <div class="meta-row"><span class="mono">Category</span><p>Enterprise software</p></div>
-        <div class="meta-row"><span class="mono">Context</span><p>Ciphertronix · 2026</p></div>
-      </div>
-      <div class="project-body rv">
-        <h3>Fraud Risk Management Platform</h3>
-        <p class="lead">Developing fraud risk management solutions for high-volume transaction systems, including data drift reporting, data-source monitoring, fraud rule workflows, validation and transaction investigation.</p>
-        <div class="stack-line">
-          <span class="tag">ASP.NET Core</span><span class="tag">C#</span><span class="tag">SQL Server</span><span class="tag">Angular</span>
-        </div>
-        <p class="highlight">Built validation and processing workflows designed for millions of daily transactions.</p>
-        <button class="case-open" data-case="case1" aria-haspopup="dialog">View case study <span class="arrow" aria-hidden="true">→</span></button>
-      </div>
-    </div>
-
-    <div class="preview rv">
-      <div class="panel">
-        <div class="panel-bar">
-          <span class="mono">Data source monitoring</span>
-          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        </div>
-        <div class="kpis">
-          <div class="kpi"><span>Sources</span><b>18</b></div>
-          <div class="kpi"><span>Freshness</span><b>OK</b></div>
-          <div class="kpi"><span>Drift checks</span><b>126</b></div>
-          <div class="kpi up"><span>Flagged</span><b>03</b></div>
-        </div>
-        <div class="panel-pad" style="border-bottom:1px solid var(--rule)">
-          <svg class="spark" viewBox="0 0 640 92" role="img" aria-label="Conceptual volume trend">
-            <line x1="0" y1="91" x2="640" y2="91" stroke="#E4E1DB"/>
-            <line x1="0" y1="46" x2="640" y2="46" stroke="#E4E1DB" stroke-dasharray="3 4"/>
-            <polyline fill="none" stroke="#15161A" stroke-width="1.4" points="0,70 45,62 90,66 135,50 180,56 225,38 270,44 315,30 360,40 405,26 450,34 495,22 540,31 585,18 630,24"/>
-            <polyline fill="none" stroke="#1F47B8" stroke-width="1.4" stroke-dasharray="4 4" points="0,82 45,79 90,80 135,74 180,76 225,70 270,72 315,66 360,69 405,62 450,66 495,58 540,63 585,55 630,58"/>
-          </svg>
-        </div>
-        <table class="table">
-          <caption class="mono" style="text-align:left;padding:10px 16px;color:var(--faint)">Conceptual representation — no client data</caption>
-          <thead><tr><th>Source</th><th class="hide-xs">Check</th><th>Volume</th><th>State</th></tr></thead>
-          <tbody>
-            <tr><td>SRC-014</td><td class="hide-xs">Sequence gap</td><td>1,284,902</td><td><span class="status"><i></i>Healthy</span></td></tr>
-            <tr><td>SRC-027</td><td class="hide-xs">Duplicate ratio</td><td>862,410</td><td><span class="status w"><i></i>Review</span></td></tr>
-            <tr><td>SRC-031</td><td class="hide-xs">Freshness</td><td>2,041,336</td><td><span class="status"><i></i>Healthy</span></td></tr>
-            <tr><td>SRC-046</td><td class="hide-xs">Anomaly score</td><td>417,088</td><td><span class="status n"><i></i>Queued</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="preview-cap">
-        <span class="mono">Fig. 01 — Monitoring &amp; drift reporting</span>
-        <span class="mono">Conceptual</span>
-      </div>
-    </div>
-  </article>
-
-  <!-- PROJECT 02 -->
-  <article class="project" id="p2">
-    <div class="project-grid">
-      <div class="project-meta rv">
-        <span class="project-idx">02</span>
-        <div class="meta-row"><span class="mono">Category</span><p>Retail systems</p></div>
-        <div class="meta-row"><span class="mono">Context</span><p>Out2Sol · 2025–2026</p></div>
-      </div>
-      <div class="project-body rv">
-        <h3>Point of Sale &amp; Delivery Management</h3>
-        <p class="lead">Production POS and delivery-management platform supporting Dine-In, Drive-Through and Kiosk ordering workflows.</p>
-        <div class="stack-line">
-          <span class="tag">C#</span><span class="tag">ASP.NET Core</span><span class="tag">REST APIs</span><span class="tag">SQL Server</span><span class="tag">jQuery</span><span class="tag">Bootstrap</span>
-        </div>
-        <p class="highlight">Reduced order-processing time by approximately 30%.</p>
-        <button class="case-open" data-case="case2" aria-haspopup="dialog">View case study <span class="arrow" aria-hidden="true">→</span></button>
-      </div>
-    </div>
-
-    <div class="preview rv">
-      <div class="panel">
-        <div class="panel-bar">
-          <span class="mono">Order channels</span>
-          <span class="mono">Live queue</span>
-        </div>
-        <div class="split">
-          <div class="chan">
-            <div class="chan-head"><span class="mono">Dine-in</span><span class="tag">07 open</span></div>
-            <div class="ticket"><b>#4412 · T12</b><span class="status"><i></i>Served</span></div>
-            <div class="ticket"><b>#4413 · T04</b><span class="status w"><i></i>Kitchen</span></div>
-            <div class="ticket"><b>#4414 · T09</b><span class="status n"><i></i>Queued</span></div>
-          </div>
-          <div class="chan">
-            <div class="chan-head"><span class="mono">Drive-through / kiosk</span><span class="tag">04 open</span></div>
-            <div class="ticket"><b>#4415 · LANE 2</b><span class="status"><i></i>Paid</span></div>
-            <div class="ticket"><b>#4416 · KIOSK 1</b><span class="status w"><i></i>Packing</span></div>
-            <div class="ticket"><b>#4417 · LANE 1</b><span class="status n"><i></i>Queued</span></div>
-          </div>
-        </div>
-        <div class="panel-pad" style="border-top:1px solid var(--rule)">
-          <div style="display:flex;justify-content:space-between;margin-bottom:10px"><span class="mono">Order cycle — before / after optimisation</span><span class="tag">~30% faster</span></div>
-          <div style="display:grid;gap:8px">
-            <div style="display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center"><span class="tag">Before</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span></div>
-            <div style="display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center"><span class="tag">After</span><span class="bar-track"><span class="bar-fill acc" style="width:70%"></span></span></div>
-          </div>
-        </div>
-      </div>
-      <div class="preview-cap">
-        <span class="mono">Fig. 02 — Channel queue &amp; dispatch</span>
-        <span class="mono">Conceptual</span>
-      </div>
-    </div>
-  </article>
-
-  <!-- PROJECT 03 -->
-  <article class="project" id="p3">
-    <div class="project-grid">
-      <div class="project-meta rv">
-        <span class="project-idx">03</span>
-        <div class="meta-row"><span class="mono">Category</span><p>E-commerce</p></div>
-        <div class="meta-row"><span class="mono">Context</span><p>Out2Sol · 2025–2026</p></div>
-      </div>
-      <div class="project-body rv">
-        <h3>E-Commerce Product Management</h3>
-        <p class="lead">Product, category and inventory management platform with real-time updates and enterprise reporting.</p>
-        <div class="stack-line">
-          <span class="tag">ASP.NET Core MVC</span><span class="tag">SQL Server</span><span class="tag">Stored Procedures</span><span class="tag">jQuery</span><span class="tag">Bootstrap</span>
-        </div>
-        <p class="highlight">Stored-procedure-optimised data access for business-critical retail operations.</p>
-        <button class="case-open" data-case="case3" aria-haspopup="dialog">View case study <span class="arrow" aria-hidden="true">→</span></button>
-      </div>
-    </div>
-
-    <div class="preview rv">
-      <div class="panel">
-        <div class="panel-bar"><span class="mono">Catalogue &amp; inventory</span><span class="mono">Real-time</span></div>
-        <table class="table">
-          <caption class="mono" style="text-align:left;padding:10px 16px;color:var(--faint)">Conceptual representation — no client data</caption>
-          <thead><tr><th>SKU</th><th class="hide-xs">Category</th><th>Stock level</th><th>Sync</th></tr></thead>
-          <tbody>
-            <tr><td>SKU-1042</td><td class="hide-xs">Beverages</td><td><span class="bar-track" style="display:block;width:120px"><span class="bar-fill" style="width:78%"></span></span></td><td><span class="status"><i></i>Live</span></td></tr>
-            <tr><td>SKU-2288</td><td class="hide-xs">Bakery</td><td><span class="bar-track" style="display:block;width:120px"><span class="bar-fill acc" style="width:34%"></span></span></td><td><span class="status"><i></i>Live</span></td></tr>
-            <tr><td>SKU-3391</td><td class="hide-xs">Packaged</td><td><span class="bar-track" style="display:block;width:120px"><span class="bar-fill" style="width:61%"></span></span></td><td><span class="status w"><i></i>Pending</span></td></tr>
-            <tr><td>SKU-4517</td><td class="hide-xs">Frozen</td><td><span class="bar-track" style="display:block;width:120px"><span class="bar-fill" style="width:12%"></span></span></td><td><span class="status"><i></i>Live</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="preview-cap">
-        <span class="mono">Fig. 03 — Inventory state</span>
-        <span class="mono">Conceptual</span>
-      </div>
-    </div>
-  </article>
-
-  <!-- PROJECT 04 -->
-  <article class="project" id="p4">
-    <div class="project-grid">
-      <div class="project-meta rv">
-        <span class="project-idx">04</span>
-        <div class="meta-row"><span class="mono">Category</span><p>Media platform</p></div>
-        <div class="meta-row"><span class="mono">Context</span><p>Personal project</p></div>
-      </div>
-      <div class="project-body rv">
-        <h3>Video Uploading Platform</h3>
-        <p class="lead">Full-featured video platform with authentication, video upload, categorisation, likes, comments and content moderation.</p>
-        <div class="stack-line">
-          <span class="tag">ASP.NET Core MVC</span><span class="tag">Entity Framework Core</span><span class="tag">REST APIs</span><span class="tag">Repository Pattern</span><span class="tag">SQL Server</span>
-        </div>
-        <p class="highlight">Clean Repository Pattern architecture with query design tuned for high-volume media content.</p>
-        <button class="case-open" data-case="case4" aria-haspopup="dialog">View case study <span class="arrow" aria-hidden="true">→</span></button>
-      </div>
-    </div>
-
-    <div class="preview rv">
-      <div class="panel">
-        <div class="panel-bar"><span class="mono">Upload &amp; moderation queue</span><span class="mono">Conceptual</span></div>
-        <div class="queue-row"><span class="name">upload_0412.mp4</span><span class="bar-track hide-sm"><span class="bar-fill" style="width:100%"></span></span><span class="status"><i></i>Published</span></div>
-        <div class="queue-row"><span class="name">upload_0413.mp4</span><span class="bar-track hide-sm"><span class="bar-fill acc" style="width:64%"></span></span><span class="status w"><i></i>Review</span></div>
-        <div class="queue-row"><span class="name">upload_0414.mp4</span><span class="bar-track hide-sm"><span class="bar-fill" style="width:28%"></span></span><span class="status n"><i></i>Encoding</span></div>
-        <div class="queue-row"><span class="name">upload_0415.mp4</span><span class="bar-track hide-sm"><span class="bar-fill" style="width:8%"></span></span><span class="status n"><i></i>Queued</span></div>
-      </div>
-      <div class="preview-cap">
-        <span class="mono">Fig. 04 — Ingest pipeline states</span>
-        <span class="mono">Conceptual</span>
-      </div>
-    </div>
-  </article>
-</section>
-
-<!-- ============== IMPACT ============== -->
-<section class="section band-dark" id="impact">
- <div class="wrap">
-  <div class="section-head rv">
-    <div class="kicker"><span class="mono">Measured outcomes</span></div>
-    <h2>Engineering, measured.</h2>
-  </div>
-  <div class="metrics">
-    <div class="metric rv">
-      <b class="count" data-to="40" data-suffix="%">0%</b>
-      <h3>Faster application response times</h3>
-      <p>Achieved by optimising SQL queries, stored procedures and backend logic across production systems.</p>
-    </div>
-    <div class="metric rv">
-      <b class="count" data-to="30" data-prefix="~" data-suffix="%">0%</b>
-      <h3>Reduced order-processing time</h3>
-      <p>Delivered through the Delivery Management System, which streamlined last-mile logistics and order tracking.</p>
-    </div>
-    <div class="metric rv">
-      <b class="count" data-to="10" data-suffix="+">0+</b>
-      <h3>Production POS modules</h3>
-      <p>Core modules developed and maintained for a large-scale Point of Sale platform serving restaurant and retail clients.</p>
-    </div>
-  </div>
- </div>
-</section>
-
-<!-- ============== EXPERIENCE ============== -->
-<section class="section wrap" id="experience">
-  <div class="section-head rv">
-    <div class="kicker"><span class="mono">Experience</span></div>
-    <h2>Where the work happened.</h2>
-  </div>
-
-  <div class="tl">
-    <article class="job now rv">
-      <div class="job-when">
-        <span class="mono">May 2026 — Present</span>
-        <span class="co"><i aria-hidden="true"></i>Ciphertronix</span>
-        <span class="tag" style="display:block;margin-top:6px;margin-left:16px">Karachi · Full-time</span>
-      </div>
-      <div>
-        <h3>Software Developer</h3>
-        <p class="role-note">Developing and maintaining ASP.NET Core, C#, SQL Server and Angular solutions for a high-volume Fraud Risk Management System.</p>
-        <details open>
-          <summary>Responsibilities <span class="sign" aria-hidden="true">+</span></summary>
-          <div>
-            <ul class="job-points">
-              <li>Designed and developed the Data Drift Reporting module with configurable validation, drift detection, filtering, pagination, reporting and optimised data retrieval.</li>
-              <li>Designed and developed Data Source Monitoring covering health, freshness, volume, duplicate, sequence-gap and anomaly monitoring.</li>
-              <li>Enhanced the Fraud Rule Engine with structured rule workflows and redesigned its UI/UX so complex rule configuration is easier to reason about.</li>
-              <li>Built high-performance validation and processing workflows for millions of daily transactions using optimised SQL, indexing, caching, pagination and batch processing.</li>
-              <li>Developed secure REST APIs and Angular interfaces for fraud rules, data quality, source monitoring, validation and transaction investigation.</li>
-            </ul>
-            <div class="chips">
-              <span class="chip">ASP.NET Core</span><span class="chip">C#</span><span class="chip">SQL Server</span><span class="chip">Angular</span><span class="chip">Fraud Rule Engine</span><span class="chip">Data Drift Reporting</span><span class="chip">Data Source Monitoring</span><span class="chip">REST APIs</span><span class="chip">Performance optimisation</span>
-            </div>
-          </div>
-        </details>
-      </div>
-    </article>
-
-    <article class="job rv">
-      <div class="job-when">
-        <span class="mono">Apr 2025 — Apr 2026</span>
-        <span class="co"><i aria-hidden="true"></i>Out2Sol</span>
-        <span class="tag" style="display:block;margin-top:6px;margin-left:16px">Karachi · Intern → Full-time</span>
-      </div>
-      <div>
-        <h3>.NET Full-Stack Developer</h3>
-        <p class="role-note">Progressed from intern to full-time developer within two months, recognised for consistent delivery and rapid technical growth.</p>
-        <details open>
-          <summary>Responsibilities <span class="sign" aria-hidden="true">+</span></summary>
-          <div>
-            <ul class="job-points">
-              <li>Developed and maintained 10+ core modules for a large-scale POS system supporting Dine-In, Drive-Through and Kiosk ordering workflows for restaurant and retail clients.</li>
-              <li>Engineered a Delivery Management System that streamlined last-mile logistics and order tracking, reducing order-processing time by approximately 30%.</li>
-              <li>Built an E-Commerce Product Management System with a dynamic product catalogue, category management and real-time inventory updates serving live retail operations.</li>
-              <li>Designed and delivered Daily Sales, Profit &amp; Loss and Sales Analytics reporting modules, enabling data-driven decision-making across business units.</li>
-              <li>Optimised SQL queries, stored procedures and backend logic, achieving up to 40% improvement in application response times.</li>
-              <li>Collaborated with cross-functional teams in an Agile/Scrum environment to deliver scalable, maintainable solutions on time and within scope.</li>
-            </ul>
-            <div class="chips">
-              <span class="chip">10+ POS modules</span><span class="chip">Delivery Management</span><span class="chip">E-Commerce</span><span class="chip">Sales Analytics</span><span class="chip">SQL optimisation</span><span class="chip">REST APIs</span><span class="chip">Stored procedures</span><span class="chip">Agile/Scrum</span>
-            </div>
-          </div>
-        </details>
-      </div>
-    </article>
-
-    <article class="job rv">
-      <div class="job-when">
-        <span class="mono">Jan 2025 — Mar 2025</span>
-        <span class="co"><i aria-hidden="true"></i>Awesome Technologies</span>
-        <span class="tag" style="display:block;margin-top:6px;margin-left:16px">Karachi · Internship</span>
-      </div>
-      <div>
-        <h3>.NET Developer Intern</h3>
-        <p class="role-note">First production exposure: desktop client, live APIs and a stored-procedure-backed data layer.</p>
-        <details open>
-          <summary>Responsibilities <span class="sign" aria-hidden="true">+</span></summary>
-          <div>
-            <ul class="job-points">
-              <li>Built a Windows desktop application consuming multiple REST APIs with robust error handling and a stored-procedure-backed data layer.</li>
-              <li>Optimised SQL queries and API endpoints, delivering measurable reductions in system response times.</li>
-              <li>Diagnosed and resolved production bugs, working with senior developers to maintain stable API-to-database communication.</li>
-            </ul>
-            <div class="chips">
-              <span class="chip">Windows desktop app</span><span class="chip">REST API integration</span><span class="chip">Stored procedures</span><span class="chip">SQL/API optimisation</span><span class="chip">Production debugging</span>
-            </div>
-          </div>
-        </details>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- ============== STACK ============== -->
-<section class="section wrap" id="stack">
-  <div class="section-head rv">
-    <div class="kicker"><span class="mono">Technical stack</span></div>
-    <h2>Tools I reach for, grouped by what they solve.</h2>
-  </div>
-  <div class="stack-grid">
-    <div class="stack-col rv">
-      <h3>Backend</h3>
-      <ul>
-        <li>C#</li><li>.NET Core</li><li>.NET Framework</li><li>ASP.NET Core MVC</li><li>Entity Framework Core</li><li>REST API design</li><li>JWT authentication</li><li>Repository pattern</li>
-      </ul>
-    </div>
-    <div class="stack-col rv">
-      <h3>Frontend</h3>
-      <ul>
-        <li>Angular</li><li>ReactJS</li><li>JavaScript</li><li>jQuery</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li>
-      </ul>
-    </div>
-    <div class="stack-col rv">
-      <h3>Database</h3>
-      <ul>
-        <li>SQL Server</li><li>MySQL</li><li>Stored procedures</li><li>Query optimisation</li><li>SQL injection prevention</li>
-      </ul>
-    </div>
-    <div class="stack-col rv">
-      <h3>Engineering</h3>
-      <ul>
-        <li>Git</li><li>GitHub</li><li>TortoiseSVN</li><li>Unit testing</li><li>API security</li><li>Input validation</li><li>Agile / Scrum</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ============== ABOUT ============== -->
-<section class="section wrap about" id="about">
-  <div class="about-grid">
-    <div class="rv">
-      <div class="kicker" style="display:flex;align-items:baseline;gap:14px;margin-bottom:18px"><span class="mono">About</span></div>
-      <h2>An engineer focused on systems that work under pressure.</h2>
-      <p class="lead">Results-driven .NET Full-Stack Developer with professional experience building production web applications across fraud management, POS, delivery and e-commerce systems. My focus is clean architecture, secure APIs, database performance and maintainable software.</p>
-    </div>
-    <div class="facts rv">
-      <div class="fact">
-        <span class="mono">Location</span>
-        <p>Karachi, Pakistan</p>
-      </div>
-      <div class="fact">
-        <span class="mono">Education</span>
-        <p>B.Sc. Software Engineering<span>Virtual University of Pakistan — expected 2028</span></p>
-      </div>
-      <div class="fact">
-        <span class="mono">Diploma</span>
-        <p>Advanced Diploma in Software Engineering<span>Aptech Learning, Karachi</span></p>
-      </div>
-      <div class="fact">
-        <span class="mono">Currently</span>
-        <p>Software Developer at Ciphertronix<span>Fraud risk management systems</span></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============== ACHIEVEMENTS ============== -->
-<section class="section wrap" id="recognition">
-  <div class="section-head rv">
-    <div class="kicker"><span class="mono">Recognition</span></div>
-  </div>
-  <div class="awards">
-    <div class="award rv">
-      <span class="mono">Feb 2026</span>
-      <div>
-        <h3>Performance Excellence Award</h3>
-        <p>Out2Sol — recognised for consistent high-quality delivery and measurable system improvements.</p>
-      </div>
-    </div>
-    <div class="award rv">
-      <span class="mono">Dec 2025</span>
-      <div>
-        <h3>Star of the Month</h3>
-        <p>Out2Sol — awarded for outstanding contributions to key project milestones.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============== CONTACT ============== -->
-<section class="section contact" id="contact">
-  <div class="wrap">
-    <div class="rv contact-card">
-      <div class="kicker" style="display:flex;align-items:baseline;gap:14px;margin-bottom:20px"><span class="mono">Contact</span></div>
-      <h2>Have a system worth building?</h2>
-      <p class="lead">Whether you're hiring, collaborating, or discussing a technical problem, I'd be happy to connect.</p>
-      <div class="contact-actions">
-        <a class="btn btn-solid" href="mailto:muhammadmoiz.net@gmail.com">Email me</a>
-        <a class="btn btn-line" href="https://www.linkedin.com/in/muhammad-moiz-a4a378258" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="btn btn-line" href="Muhammad_Moiz_CV.pdf" download>Download résumé</a>
-      </div>
-      <div class="contact-list">
-        <div>
-          <span class="mono">Email</span>
-          <a href="mailto:muhammadmoiz.net@gmail.com">muhammadmoiz.net@gmail.com</a>
-        </div>
-        <div>
-          <span class="mono">Phone</span>
-          <a href="tel:+923121158240">+92 312 1158240</a>
-        </div>
-        <div>
-          <span class="mono">Based in</span>
-          <p>Karachi, Pakistan</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
+  </section>
 </main>
-
-<footer>
-  <div class="wrap foot">
-    <div>
-      <b>Muhammad Moiz</b>
-      <p>.NET Full-Stack Developer · Karachi, Pakistan</p>
-    </div>
-    <div class="foot-links">
-      <a href="https://www.linkedin.com/in/muhammad-moiz-a4a378258" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a href="mailto:muhammadmoiz.net@gmail.com">Email</a>
-      <a href="Muhammad_Moiz_CV.pdf" download>Résumé</a>
-    </div>
-    <p style="font-size:var(--fs-sm);color:var(--faint)">© 2026 Muhammad Moiz</p>
-  </div>
-</footer>
-
-<!-- ============== CASE STUDY SHEET ============== -->
-<div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="case-title" hidden>
-  <div class="case-scrim" data-close></div>
-  <div class="case-sheet" role="document" data-lenis-prevent>
-    <div class="case-top">
-      <span class="mono" id="case-eyebrow">Case study</span>
-      <button class="case-close" id="case-close" data-close>Close <span aria-hidden="true">✕</span></button>
-    </div>
-    <div class="case-body" id="case-body"></div>
-  </div>
-</div>
-
-<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js" defer></script>
-<script>
-/* motion layer: runs before the main script so reveal classes exist when its observer starts */
-(function(){
-  "use strict";
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var $ = function(s,c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
-
-  /* reveal targets + direction variants */
-  $('.strip-item,.marquee').forEach(function(el){ el.classList.add('rv'); });
-  $('.project-meta').forEach(function(el){ el.classList.add('rv-left'); });
-  $('.project-body').forEach(function(el){ el.classList.add('rv-right'); });
-  $('.preview,.metric,.award,.stack-col').forEach(function(el){ el.classList.add('rv-scale'); });
-  /* stagger siblings */
-  ['.strip-in','.metrics','.stack-grid','.awards','.tl'].forEach(function(sel){
-    $(sel).forEach(function(group){
-      $('.rv', group).forEach(function(el,i){ el.style.setProperty('--d', (i*110)+'ms'); });
-    });
-  });
-
-  /* cursor spotlight */
-  $('.strip-item,.stack-col,.award,.job,#work .project').forEach(function(el){
-    el.classList.add('spot');
-    el.addEventListener('pointermove', function(e){
-      var r = el.getBoundingClientRect();
-      el.style.setProperty('--mx', (e.clientX - r.left)+'px');
-      el.style.setProperty('--my', (e.clientY - r.top)+'px');
-    });
-  });
-
-  /* long bullet lists: show 3, expand on demand */
-  $('.job-points').forEach(function(ul){
-    var n = ul.children.length;
-    if(n <= 3) return;
-    ul.classList.add('clamp');
-    var b = document.createElement('button');
-    b.type = 'button'; b.className = 'more-btn'; b.setAttribute('aria-expanded','false');
-    b.textContent = 'Show all ' + n + ' highlights';
-    b.addEventListener('click', function(){
-      var open = !ul.classList.toggle('clamp');
-      b.setAttribute('aria-expanded', open ? 'true' : 'false');
-      b.textContent = open ? 'Show less' : 'Show all ' + n + ' highlights';
-    });
-    ul.parentNode.insertBefore(b, ul.nextSibling);
-  });
-
-  /* progress bar, hide-on-scroll nav, back-to-top: one rAF-throttled scroll handler */
-  var bar = document.getElementById('progress'), nav = document.getElementById('nav'), toTop = document.getElementById('to-top');
-  var lastY = window.scrollY, ticking = false;
-  var onScroll = function(){
-    var y = window.scrollY, max = document.documentElement.scrollHeight - innerHeight;
-    bar.style.transform = 'scaleX(' + (max > 0 ? y/max : 0) + ')';
-    if(nav.classList.contains('menu-open') || y < 240 || y < lastY - 4) nav.classList.remove('nav-hide');
-    else if(y > lastY + 4) nav.classList.add('nav-hide');
-    toTop.classList.toggle('show', y > 700);
-    lastY = y; ticking = false;
-  };
-  window.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
-  onScroll();
-
-  /* smooth scroll: Lenis when it loads, native smooth scrolling otherwise */
-  var lenis = null;
-  var go = function(target){
-    if(lenis){ lenis.scrollTo(target, {offset: target === 0 ? 0 : -90, duration: 1.2}); }
-    else if(target === 0){ window.scrollTo({top:0, behavior: reduced ? 'auto' : 'smooth'}); }
-    else { target.scrollIntoView({behavior: reduced ? 'auto' : 'smooth'}); }
-  };
-  toTop.addEventListener('click', function(){ go(0); });
-  document.addEventListener('click', function(e){
-    var a = e.target.closest && e.target.closest('a[href^="#"]');
-    if(!a) return;
-    var id = a.getAttribute('href');
-    if(id === '#' || id === '#main') return;
-    var t = id === '#top' ? 0 : document.querySelector(id);
-    if(t === null) return;
-    e.preventDefault();
-    go(t);
-    if(history.replaceState) history.replaceState(null, '', id);
-  });
-  window.addEventListener('load', function(){
-    if(reduced || typeof window.Lenis !== 'function') return;
-    lenis = new window.Lenis({duration: 1.15, smoothWheel: true});
-    var raf = function(t){ lenis.raf(t); requestAnimationFrame(raf); };
-    requestAnimationFrame(raf);
-    /* pause page scrolling while the case-study sheet is open */
-    new MutationObserver(function(){
-      if(document.body.classList.contains('locked')) lenis.stop(); else lenis.start();
-    }).observe(document.body, {attributes:true, attributeFilter:['class']});
-  });
-})();
-</script>
-<script>
-(function(){
-  "use strict";
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* ---------- nav compact + active link ---------- */
-  var nav = document.getElementById('nav');
-  var onScroll = function(){
-    if(window.scrollY > 12) nav.classList.add('is-stuck'); else nav.classList.remove('is-stuck');
-  };
-  onScroll();
-  window.addEventListener('scroll', onScroll, {passive:true});
-
-  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
-  var targets = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
-  if('IntersectionObserver' in window && targets.length){
-    var spy = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(!e.isIntersecting) return;
-        links.forEach(function(a){ a.classList.toggle('is-active', a.getAttribute('href') === '#'+e.target.id); });
-      });
-    },{rootMargin:'-45% 0px -50% 0px'});
-    targets.forEach(function(t){ spy.observe(t); });
-  }
-
-  /* ---------- mobile menu ---------- */
-  var burger = document.getElementById('burger');
-  burger.addEventListener('click', function(){
-    var open = nav.classList.toggle('menu-open');
-    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
-    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  });
-  document.querySelectorAll('#mobile-menu a').forEach(function(a){
-    a.addEventListener('click', function(){
-      nav.classList.remove('menu-open');
-      burger.setAttribute('aria-expanded','false');
-    });
-  });
-
-  /* ---------- reveals ---------- */
-  var rv = document.querySelectorAll('.rv');
-  if(reduced || !('IntersectionObserver' in window)){
-    rv.forEach(function(el){ el.classList.add('in'); });
-  } else {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
-      });
-    },{rootMargin:'0px 0px -8% 0px', threshold:.08});
-    rv.forEach(function(el){ io.observe(el); });
-  }
-
-  /* ---------- count up ---------- */
-  var counters = document.querySelectorAll('.count');
-  var runCount = function(el){
-    var to = parseFloat(el.dataset.to) || 0;
-    var pre = el.dataset.prefix || '';
-    var suf = el.dataset.suffix || '';
-    if(reduced){ el.textContent = pre + to + suf; return; }
-    var start = null, dur = 1100;
-    var step = function(ts){
-      if(!start) start = ts;
-      var p = Math.min((ts - start)/dur, 1);
-      var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = pre + Math.round(to * eased) + suf;
-      if(p < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  };
-  if('IntersectionObserver' in window){
-    var cio = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if(e.isIntersecting){ runCount(e.target); cio.unobserve(e.target); } });
-    },{threshold:.6});
-    counters.forEach(function(c){ cio.observe(c); });
-  } else {
-    counters.forEach(runCount);
-  }
-
-  /* ---------- case studies ---------- */
-  var CASES = {
-    case1: {
-      eyebrow: 'Case study 01 — Enterprise software',
-      title: 'Fraud Risk Management Platform',
-      lead: 'Fraud risk management for high-volume transaction systems: data drift reporting, data-source monitoring, fraud rule workflows, validation and transaction investigation.',
-      role: 'Software Developer, Ciphertronix — backend services in ASP.NET Core and C#, SQL Server data layer, and Angular interfaces. May 2026 – present.',
-      challenge: [
-        'Fraud decisions are only as good as the data behind them. Source feeds arrive at different times, in different volumes, and degrade quietly — a duplicate batch or a silent gap in a sequence can skew risk scoring long before anyone notices.',
-        'At the same time, validation and processing had to keep pace with millions of transactions per day, and rule configuration was complex enough that the interface itself was a source of error.'
-      ],
-      approach: [
-        'Designed the Data Drift Reporting module around configurable validation: drift detection, filtering, pagination, reporting and optimised data retrieval, so analysts can narrow down a suspect feed without waiting on full-table scans.',
-        'Built Data Source Monitoring to watch health, freshness, volume, duplicate ratio, sequence gaps and anomalies — turning quiet data degradation into an explicit, reviewable state.',
-        'Enhanced the Fraud Rule Engine with structured rule workflows and redesigned its UI/UX so complex rule configuration is easier to reason about and harder to get wrong.'
-      ],
-      arch: [
-        {b:'Angular', s:'Investigation UI'},
-        {b:'ASP.NET Core', s:'Secure REST APIs'},
-        {b:'Validation layer', s:'C# services'},
-        {b:'SQL Server', s:'Indexed · batched'}
-      ],
-      features: [
-        'Configurable validation rules with drift detection and reporting',
-        'Source health, freshness, volume, duplicate and sequence-gap monitoring',
-        'Anomaly monitoring across data sources',
-        'Structured fraud rule workflows with a redesigned configuration UI',
-        'Secure REST APIs for fraud rules, data quality and transaction investigation',
-        'Server-side filtering and pagination for large result sets'
-      ],
-      impact: [
-        {b:'Millions', s:'Daily transactions handled by the validation and processing workflows'},
-        {b:'6 checks', s:'Monitoring dimensions per source: health, freshness, volume, duplicates, sequence gaps, anomalies'}
-      ],
-      perf: 'Throughput was addressed with optimised SQL, indexing, caching, pagination and batch processing, alongside ongoing debugging and optimisation of backend services and database operations.',
-      stack: ['ASP.NET Core','C#','SQL Server','Angular','REST APIs','JWT Authentication'],
-      note: 'This is client enterprise work. Rule logic, schemas, thresholds and any customer data are confidential and deliberately excluded; the architecture above is a generalised view.'
-    },
-    case2: {
-      eyebrow: 'Case study 02 — Retail systems',
-      title: 'Point of Sale & Delivery Management',
-      lead: 'Production POS and delivery-management platform supporting Dine-In, Drive-Through and Kiosk ordering workflows for restaurant and retail clients.',
-      role: '.NET Full-Stack Developer, Out2Sol — backend APIs, database operations and module delivery across the POS and DMS platform. Apr 2025 – Apr 2026.',
-      challenge: [
-        'One platform had to serve three very different ordering behaviours. A dine-in ticket, a drive-through lane and a self-service kiosk each imply different timing, different staff handoffs and different failure modes, but they all settle into the same order, inventory and reporting tables.',
-        'On the delivery side, last-mile logistics and order tracking were slowing the cycle from order placed to order out the door.'
-      ],
-      approach: [
-        'Developed and maintained 10+ core POS modules covering order management, inventory and transactional workflows.',
-        'Engineered a Delivery Management System that streamlined last-mile logistics and order tracking.',
-        'Built and integrated REST APIs in C#/ASP.NET Core connecting backend services to client-facing applications, with stored procedures maintained for transactional and reporting operations.',
-        'Optimised SQL queries, stored procedures and backend logic across production systems.'
-      ],
-      arch: [
-        {b:'POS clients', s:'Dine-in · Drive-through · Kiosk'},
-        {b:'ASP.NET Core', s:'REST APIs'},
-        {b:'Order & DMS services', s:'C#'},
-        {b:'SQL Server', s:'Stored procedures'}
-      ],
-      features: [
-        'Order management across Dine-In, Drive-Through and Kiosk channels',
-        'Delivery Management System with order tracking and last-mile logistics',
-        'Inventory and transactional workflow modules',
-        'Daily Sales, Profit & Loss and Sales Analytics reporting',
-        'REST API integration between backend services and client applications'
-      ],
-      impact: [
-        {b:'~30%', s:'Reduction in order-processing time after the Delivery Management work'},
-        {b:'40%', s:'Improvement in application response times from SQL and backend optimisation'},
-        {b:'10+', s:'Production POS modules developed and maintained'},
-        {b:'3', s:'Ordering channels supported by a single platform'}
-      ],
-      perf: 'Gains came from query and stored-procedure optimisation plus backend logic changes, measured against production response times rather than synthetic benchmarks.',
-      stack: ['C#','ASP.NET Core','REST APIs','SQL Server','jQuery','Bootstrap','Agile/Scrum'],
-      note: 'Delivered for restaurant and retail clients of Out2Sol. Client names, business data and internal schemas are not disclosed.'
-    },
-    case3: {
-      eyebrow: 'Case study 03 — E-commerce',
-      title: 'E-Commerce Product Management',
-      lead: 'Product, category and inventory management platform with real-time updates and enterprise reporting, serving live retail operations.',
-      role: '.NET Full-Stack Developer, Out2Sol — product catalogue, category management, inventory modules and the reporting layer behind them.',
-      challenge: [
-        'A catalogue that is edited while it is being sold from cannot go stale. Category changes, product edits and stock movements all have to land quickly and stay consistent for business-critical retail operations.'
-      ],
-      approach: [
-        'Delivered product, category and inventory management modules with real-time updates.',
-        'Applied clean architecture with stored-procedure-optimised data access for read-heavy catalogue and reporting paths.',
-        'Built enterprise-grade reporting dashboards on top of the same data layer.'
-      ],
-      arch: [
-        {b:'jQuery / Bootstrap', s:'Admin UI'},
-        {b:'ASP.NET Core MVC', s:'Controllers'},
-        {b:'Data access layer', s:'Stored procedures'},
-        {b:'SQL Server', s:'Catalogue · inventory'}
-      ],
-      features: [
-        'Dynamic product catalogue with category management',
-        'Real-time inventory updates',
-        'Enterprise-grade reporting dashboards',
-        'Stored-procedure-optimised data access'
-      ],
-      impact: [
-        {b:'Live', s:'Deployed into active retail operations rather than a staging environment'},
-        {b:'Real-time', s:'Inventory updates reflected across catalogue and reporting'}
-      ],
-      perf: 'Read paths were kept fast by pushing set-based work into stored procedures and keeping the data access layer thin.',
-      stack: ['ASP.NET Core MVC','SQL Server','Stored Procedures','jQuery','Bootstrap'],
-      note: 'Client retail data and schema details are not disclosed.'
-    },
-    case4: {
-      eyebrow: 'Case study 04 — Media platform',
-      title: 'Video Uploading Platform',
-      lead: 'Full-featured video platform with authentication, video upload, categorisation, likes, comments and content moderation.',
-      role: 'Sole developer — architecture, data model, APIs and interface.',
-      challenge: [
-        'Media platforms get heavy fast. Listing, filtering and engagement queries all touch the same growing set of records, and without a disciplined data access layer the query surface sprawls until every new feature costs a full-table scan.'
-      ],
-      approach: [
-        'Structured the application around the Repository Pattern to keep data access in one place and testable.',
-        'Implemented scalable data access with Entity Framework Core and optimised query design for high-volume media content.',
-        'Built authentication, upload, categorisation, likes, comments and moderation as distinct, well-scoped modules.'
-      ],
-      arch: [
-        {b:'ASP.NET Core MVC', s:'Views & controllers'},
-        {b:'REST APIs', s:'Engagement · upload'},
-        {b:'Repository layer', s:'EF Core'},
-        {b:'SQL Server', s:'Media metadata'}
-      ],
-      features: [
-        'User authentication',
-        'Video upload and categorisation',
-        'Likes and comments',
-        'Content moderation workflow',
-        'Repository Pattern data access with EF Core'
-      ],
-      impact: [
-        {b:'Clean', s:'Repository Pattern architecture keeping data access isolated and testable'},
-        {b:'Tuned', s:'Query design aimed at high-volume media content'}
-      ],
-      perf: 'Query design was the focus rather than raw infrastructure: keeping list and engagement reads efficient as the content set grows.',
-      stack: ['ASP.NET Core MVC','Entity Framework Core','REST APIs','Repository Pattern','SQL Server'],
-      note: ''
-    }
-  };
-
-  var sheet = document.getElementById('case');
-  var body = document.getElementById('case-body');
-  var eyebrow = document.getElementById('case-eyebrow');
-  var closeBtn = document.getElementById('case-close');
-  var lastFocus = null;
-
-  var esc = function(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); };
-
-  var section = function(label, html){
-    return '<div class="case-sec"><span class="mono">'+label+'</span><div>'+html+'</div></div>';
-  };
-
-  var render = function(key){
-    var c = CASES[key];
-    if(!c) return;
-    eyebrow.textContent = c.eyebrow;
-    var html = '';
-    html += '<h3 id="case-title">'+esc(c.title)+'</h3>';
-    html += '<p class="lead">'+esc(c.lead)+'</p>';
-    html += section('Role', '<p>'+esc(c.role)+'</p>');
-    html += section('Challenge', c.challenge.map(function(p){ return '<p>'+esc(p)+'</p>'; }).join(''));
-    html += section('Approach', c.approach.map(function(p){ return '<p>'+esc(p)+'</p>'; }).join(''));
-
-    var archHtml = '<div class="arch"><div class="arch-row">';
-    archHtml += '<div class="arch-box"><b>'+esc(c.arch[0].b)+'</b><span>'+esc(c.arch[0].s)+'</span></div>';
-    archHtml += '</div><div class="arch-flow">↓</div><div class="arch-row">';
-    archHtml += '<div class="arch-box"><b>'+esc(c.arch[1].b)+'</b><span>'+esc(c.arch[1].s)+'</span></div>';
-    archHtml += '<div class="arch-box"><b>'+esc(c.arch[2].b)+'</b><span>'+esc(c.arch[2].s)+'</span></div>';
-    archHtml += '</div><div class="arch-flow">↓</div><div class="arch-row">';
-    archHtml += '<div class="arch-box"><b>'+esc(c.arch[3].b)+'</b><span>'+esc(c.arch[3].s)+'</span></div>';
-    archHtml += '</div></div>';
-    html += section('Architecture', archHtml);
-
-    html += section('Key features', '<ul class="case-list">'+c.features.map(function(f){ return '<li>'+esc(f)+'</li>'; }).join('')+'</ul>');
-
-    var impactHtml = '<div class="impact-grid">'+c.impact.map(function(i){
-      return '<div><b>'+esc(i.b)+'</b><span>'+esc(i.s)+'</span></div>';
-    }).join('')+'</div><p style="margin-top:18px">'+esc(c.perf)+'</p>';
-    html += section('Impact', impactHtml);
-
-    html += section('Stack', '<div class="stack-line">'+c.stack.map(function(s){ return '<span class="tag">'+esc(s)+'</span>'; }).join('')+'</div>');
-
-    if(c.note){ html += '<p class="note">'+esc(c.note)+'</p>'; }
-    body.innerHTML = html;
-    sheet.setAttribute('aria-labelledby','case-title');
-  };
-
-  var open = function(key, trigger){
-    lastFocus = trigger || document.activeElement;
-    render(key);
-    sheet.hidden = false;
-    document.body.classList.add('locked');
-    requestAnimationFrame(function(){ sheet.classList.add('is-open'); });
-    closeBtn.focus();
-  };
-
-  var close = function(){
-    sheet.classList.remove('is-open');
-    document.body.classList.remove('locked');
-    var done = function(){ sheet.hidden = true; };
-    if(reduced){ done(); } else { setTimeout(done, 300); }
-    if(lastFocus) lastFocus.focus();
-  };
-
-  document.querySelectorAll('.case-open').forEach(function(btn){
-    btn.addEventListener('click', function(){ open(btn.dataset.case, btn); });
-  });
-  sheet.addEventListener('click', function(e){
-    if(e.target.hasAttribute('data-close')) close();
-  });
-  document.addEventListener('keydown', function(e){
-    if(e.key === 'Escape' && !sheet.hidden) close();
-    if(e.key === 'Tab' && !sheet.hidden){
-      var f = sheet.querySelectorAll('a[href],button:not([disabled])');
-      if(!f.length) return;
-      var first = f[0], last = f[f.length-1];
-      if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
-      else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
-    }
-  });
-
-  /* ---------- experience: details open on desktop, collapsed on mobile ---------- */
-  var mq = window.matchMedia('(max-width: 860px)');
-  var syncDetails = function(){
-    document.querySelectorAll('.job details').forEach(function(d, i){
-      d.open = mq.matches ? (i === 0) : true;
-    });
-  };
-  syncDetails();
-  if(mq.addEventListener) mq.addEventListener('change', syncDetails);
-  else if(mq.addListener) mq.addListener(syncDetails);
-})();
-</script>
+<footer class="wrap"><span>© 2026 Muhammad Moiz</span><a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a></footer>
+<dialog aria-labelledby="case-title">
+  <div class="dialog-bar"><span>Case study</span><button aria-label="Close case study" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <div class="study"><h2 id="case-title"></h2><div id="content"></div></div>
+</dialog>
 </body>
 </html>
