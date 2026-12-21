@@ -1,43 +1,31 @@
 'use strict';
 
 const toggle = document.querySelector('#toggle');
-const nav = document.querySelector('#nav');
-const links = [...nav.querySelectorAll('a')];
-const sections = links.map(link => document.querySelector(link.hash));
-const menuOpen = () => toggle.getAttribute('aria-expanded') === 'true';
-function setMenu(open) {
-  toggle.setAttribute('aria-expanded', open);
-}
-
-toggle.addEventListener('click', () => setMenu(!menuOpen()));
+const expanded = () => toggle.getAttribute('aria-expanded') === 'true';
+const setMenu = open => toggle.setAttribute('aria-expanded', open);
+toggle.addEventListener('click', () => setMenu(!expanded()));
 document.addEventListener('click', event => {
-  if (menuOpen() && !toggle.contains(event.target)) setMenu(false);
+  if (expanded() && !toggle.contains(event.target)) setMenu(false);
 });
 document.addEventListener('focusin', event => {
-  if (!event.target.closest('.bar')) setMenu(false);
+  if (expanded() && !event.target.closest('.bar')) setMenu(false);
 });
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && menuOpen()) {
+  if (event.key === 'Escape' && expanded()) {
     setMenu(false);
     toggle.focus();
   }
 });
 
-const contact = document.querySelector('#contact');
-let active = 0;
-function updateNav() {
-  const line = Math.min(innerHeight * 0.35, 260);
-  const atEnd = contact.getBoundingClientRect().top < line ||
-    Math.ceil(scrollY + innerHeight) >= document.documentElement.scrollHeight;
-  const index = atEnd ? -1 : sections.findLastIndex(section => section.getBoundingClientRect().top <= line);
-  if (active === index) return;
-  links[active]?.removeAttribute('aria-current');
-  links[index]?.setAttribute('aria-current', 'location');
-  active = index;
+const time = document.querySelector('#local-time');
+if (time) {
+  const clock = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Asia/Karachi', hour: '2-digit', minute: '2-digit'
+  });
+  const updateTime = () => { time.textContent = clock.format(new Date()) + ' PKT'; };
+  updateTime();
+  setInterval(updateTime, 30000);
 }
-window.addEventListener('scroll', updateNav, { passive: true });
-window.addEventListener('resize', updateNav);
-updateNav();
 
 function selectButton(selected) {
   for (const button of selected.parentElement.querySelectorAll('button')) {
@@ -46,73 +34,94 @@ function selectButton(selected) {
 }
 
 const filters = document.querySelector('.filters');
-filters.hidden = false;
-filters.addEventListener('click', event => {
-  const button = event.target.closest('button');
-  if (!button) return;
-  selectButton(button);
-  const filter = button.dataset.filter;
-  for (const card of document.querySelectorAll('.project')) {
-    card.hidden = filter !== 'all' && !card.dataset.category.split(' ').includes(filter);
-  }
-});
-
-const dialog = document.querySelector('dialog');
-const content = dialog.querySelector('#content');
-document.querySelectorAll('.open').forEach(button => {
-  const project = button.closest('.project') || document.getElementById(button.dataset.project);
-  const title = project.querySelector('h3').textContent;
-  button.setAttribute('aria-label', 'View case study for ' + title);
-  button.addEventListener('click', () => {
-    dialog.querySelector('h2').textContent = title;
-    content.replaceChildren(project.querySelector('.tags').cloneNode(true),
-      project.querySelector('template').content.cloneNode(true));
-    dialog.showModal();
-    dialog.scrollTop = 0;
+if (filters) {
+  filters.hidden = false;
+  filters.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    selectButton(button);
+    const filter = button.dataset.filter;
+    for (const card of document.querySelectorAll('.project')) {
+      card.hidden = filter !== 'all' && !card.dataset.category.split(' ').includes(filter);
+    }
   });
-});
-dialog.querySelector('.dialog-bar button').addEventListener('click', () => dialog.close());
-dialog.addEventListener('click', event => {
-  if (event.target === dialog) dialog.close();
+  window.addEventListener('hashchange', () => {
+    if (document.getElementById(location.hash.slice(1))?.matches('.project[hidden]')) {
+      filters.querySelector('[data-filter="all"]').click();
+    }
+  });
+}
+
+const gallery = document.querySelector('.gallery');
+gallery?.addEventListener('click', event => {
   const choice = event.target.closest('[data-image]');
   if (!choice) return;
   selectButton(choice);
-  const image = content.querySelector('.gallery img');
+  const image = gallery.querySelector('img');
   image.alt = 'Merchora ' + choice.textContent + ', open full size';
-  image.parentElement.href = image.src = 'assets/' + choice.dataset.image + '.webp';
+  image.parentElement.href = image.src = '../assets/' + choice.dataset.image + '.webp';
 });
 
-// Leave the original values in place for reduced motion and without JavaScript.
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-if ('IntersectionObserver' in window && !reducedMotion.matches) {
-  const reveals = new IntersectionObserver(entries => {
-    for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      entry.target.classList.add('enter');
-      reveals.unobserve(entry.target);
-    }
-  });
-  document.querySelectorAll('.heading, .project, .timeline article, .skills article, .about > div, .contact')
-    .forEach(element => reveals.observe(element));
+if ('IntersectionObserver' in window) {
+  const navLinks = [...document.querySelectorAll('nav a')];
+  if (filters) {
+    const visible = new Set();
+    const currentSection = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) visible.add(entry.target.id);
+        else visible.delete(entry.target.id);
+      }
+      const current = visible.has('impact') || visible.has('footer')
+        ? null : navLinks.find(link => visible.has(link.hash.slice(1)));
+      for (const link of navLinks) {
+        if (link === current) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      }
+    }, { rootMargin: '-110px 0px 0px 0px' });
+    currentSection.observe(document.querySelector('#impact'));
+    currentSection.observe(document.querySelector('footer'));
+    navLinks.forEach(link => currentSection.observe(document.querySelector(link.hash)));
+  } else {
+    navLinks[0].setAttribute('aria-current', 'location');
+  }
 
+  if (!reducedMotion.matches && !CSS.supports('animation-timeline: view()')) {
+    const reveals = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add('enter');
+        reveals.unobserve(entry.target);
+      }
+    });
+    document.querySelectorAll('.heading,.project,.timeline article,.skills article,.about>div,#contact .wrap,.story h2')
+      .forEach(element => reveals.observe(element));
+  }
   const metrics = document.querySelector('#impact');
+  if (metrics && !reducedMotion.matches) observeCounters(metrics);
+}
+
+function observeCounters(metrics) {
   const counters = [...metrics.querySelectorAll('strong')].map(element => {
     const label = element.textContent;
     return { element, label, goal: Number(label.match(/\d+/)[0]) };
   });
   let frame;
-  function finishCount() {
+  function finish() {
     cancelAnimationFrame(frame);
-    metrics.classList.remove('counting');
-    for (const { element, label } of counters) element.textContent = label;
+    for (const { element, label } of counters) {
+      element.textContent = label;
+      element.style.removeProperty('min-width');
+    }
   }
 
   function countUp() {
+    const widths = counters.map(({ element }) => element.getBoundingClientRect().width);
+    counters.forEach(({ element }, index) => element.style.minWidth = widths[index] + 'px');
     const start = performance.now();
-    metrics.classList.add('counting');
     function tick(now) {
       const progress = Math.max(0, (now - start) / 1400);
-      if (progress >= 1 || reducedMotion.matches) return finishCount();
+      if (progress >= 1 || reducedMotion.matches) return finish();
       const eased = 1 - (1 - progress) ** 2;
       for (const { element, label, goal } of counters) {
         const next = label.replace(/\d+/, Math.round(goal * eased));
@@ -123,18 +132,18 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
     tick(start);
   }
 
-  // Re-arm only after the whole strip leaves the viewport.
   let counted = false;
-  const highlights = new IntersectionObserver(([entry]) => {
-    if (!entry.isIntersecting && counted) {
-      finishCount();
-      counted = false;
-    } else if (entry.intersectionRatio >= .45 && !counted && !reducedMotion.matches) {
-      counted = true;
-      countUp();
+  const highlights = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting && counted) {
+        finish();
+        counted = false;
+      } else if (entry.intersectionRatio >= .45 && !counted && !reducedMotion.matches) {
+        counted = true;
+        countUp();
+      }
     }
   }, { threshold: [0, .45] });
-  // On tall screens the strip is already visible before the first scroll.
   if (scrollY > 0) highlights.observe(metrics);
   else window.addEventListener('scroll', () => highlights.observe(metrics), { once: true, passive: true });
 }

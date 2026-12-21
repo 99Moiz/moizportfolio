@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://moizdev.vercel.app/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://moizdev.vercel.app/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://moizdev.vercel.app/projects/merchora-erp.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://moizdev.vercel.app/projects/fraud-risk-management.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://moizdev.vercel.app/projects/pos-and-delivery.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://moizdev.vercel.app/projects/product-catalogue.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://moizdev.vercel.app/projects/video-platform.html</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
