@@ -1,5 +1,12 @@
 'use strict';
 
+// A local file preview has no server to resolve directory links.
+if (location.protocol === 'file:') {
+  document.querySelectorAll('a[href="../"], a[href^="../#"]').forEach(link => {
+    link.href = '../index.html' + link.hash;
+  });
+}
+
 const toggle = document.querySelector('#toggle');
 const expanded = () => toggle.getAttribute('aria-expanded') === 'true';
 const setMenu = open => toggle.setAttribute('aria-expanded', open);
@@ -109,15 +116,10 @@ function observeCounters(metrics) {
   let frame;
   function finish() {
     cancelAnimationFrame(frame);
-    for (const { element, label } of counters) {
-      element.textContent = label;
-      element.style.removeProperty('min-width');
-    }
+    for (const { element, label } of counters) element.textContent = label;
   }
 
   function countUp() {
-    const widths = counters.map(({ element }) => element.getBoundingClientRect().width);
-    counters.forEach(({ element }, index) => element.style.minWidth = widths[index] + 'px');
     const start = performance.now();
     function tick(now) {
       const progress = Math.max(0, (now - start) / 1400);
